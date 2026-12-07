@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anjali ❤ Avinash: Wedding Venue 3D Decor Plan · Praveg Rezort Silvassa</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  :root { --gold:#d4a24c; --maroon:#7a1f2b; --bg:rgba(255,250,242,.94); --ink:#3a2a1e; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; overflow:hidden; font-family:Poppins,system-ui,sans-serif; color:var(--ink); background:#000; }
+  #c { position:fixed; inset:0; display:block; }
+  header { position:fixed; top:12px; left:50%; transform:translateX(-50%); text-align:center; pointer-events:none;
+    background:var(--bg); padding:6px 26px 8px; border-radius:40px; box-shadow:0 4px 18px rgba(0,0,0,.25); border:1.5px solid var(--gold); }
+  header h1 { margin:0; font-family:'Great Vibes',cursive; font-weight:400; font-size:34px; color:var(--maroon); line-height:1.1; }
+  header p { margin:0; font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:#8a6a3a; }
+  #side { position:fixed; top:90px; left:12px; width:255px; max-height:calc(100% - 330px); overflow:auto; background:var(--bg);
+    border-radius:14px; padding:12px; box-shadow:0 4px 18px rgba(0,0,0,.25); border:1px solid #e8d2a8; }
+  #side h3 { margin:4px 0 8px; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:#8a6a3a; }
+  .zbtn { display:flex; align-items:center; gap:8px; width:100%; text-align:left; border:0; background:transparent; padding:6px 8px; border-radius:9px;
+    font:inherit; font-size:13px; color:var(--ink); cursor:pointer; }
+  .zbtn:hover, .zbtn.on { background:#f6e6c8; }
+  .zbtn .dot { width:12px; height:12px; border-radius:50%; flex:none; border:1px solid rgba(0,0,0,.2); }
+  .zbtn small { display:block; color:#9a7a4a; font-size:11px; }
+  .row { display:flex; gap:6px; flex-wrap:wrap; margin-top:8px; }
+  .act { flex:1 1 auto; border:1px solid var(--gold); background:#fff7e8; color:var(--maroon); border-radius:20px; padding:6px 10px; font:inherit; font-size:12px; cursor:pointer; }
+  .act:hover { background:#f6e6c8; }
+  .act.on { background:var(--maroon); color:#fff; border-color:var(--maroon); }
+  #info { position:fixed; top:90px; right:12px; width:360px; max-height:calc(100% - 110px); overflow:auto; background:var(--bg);
+    border-radius:14px; padding:16px; box-shadow:0 4px 18px rgba(0,0,0,.25); border:1px solid #e8d2a8; display:none; }
+  #info h2 { margin:0 0 2px; font-size:19px; color:var(--maroon); }
+  #info .ev { font-size:12px; color:#8a6a3a; text-transform:uppercase; letter-spacing:.08em; }
+  #info ul { padding-left:18px; margin:10px 0; font-size:13px; line-height:1.5; }
+  #info .note { font-size:12px; background:#fff1d6; border-left:3px solid var(--gold); padding:6px 9px; border-radius:6px; margin:8px 0; }
+  .thumbs { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; }
+  .thumbs button { padding:0; border:0; background:none; cursor:pointer; }
+  .thumbs img { width:100%; aspect-ratio:1; object-fit:cover; border-radius:8px; border:2px solid #fff; box-shadow:0 1px 4px rgba(0,0,0,.25); }
+  .thumbs span { display:block; font-size:10px; color:#7a6040; line-height:1.2; margin-top:2px; }
+  .x { position:absolute; top:8px; right:10px; border:0; background:none; font-size:20px; cursor:pointer; color:#8a6a3a; }
+  #hint { position:fixed; bottom:12px; left:50%; transform:translateX(-50%); background:rgba(0,0,0,.55); color:#fff; font-size:12px; padding:6px 14px; border-radius:20px; pointer-events:none; white-space:nowrap; }
+  #disclaimer { position:fixed; bottom:12px; right:12px; max-width:290px; background:rgba(0,0,0,.55); color:#f3e3c3; font-size:11px; padding:6px 10px; border-radius:10px; }
+  dialog { border:0; border-radius:14px; padding:10px; max-width:92vw; max-height:92vh; background:#fffaf2; }
+  dialog img { max-width:88vw; max-height:80vh; display:block; border-radius:8px; }
+  dialog p { margin:6px 2px 0; font-size:13px; text-align:center; }
+  dialog::backdrop { background:rgba(0,0,0,.7); }
+
+  #nav { position:fixed; left:12px; bottom:12px; background:var(--bg); border:1px solid #e8d2a8; border-radius:14px; padding:8px; box-shadow:0 4px 18px rgba(0,0,0,.25);
+    display:grid; grid-template-columns:repeat(3,38px); grid-template-rows:repeat(3,38px) auto; gap:4px; user-select:none; z-index:5; }
+  #nav button { border:1px solid var(--gold); background:#fff7e8; color:var(--maroon); border-radius:10px; font:inherit; font-size:18px; cursor:pointer; padding:0; touch-action:none; }
+  #nav button:hover { background:#f6e6c8; } #nav button:active { background:var(--maroon); color:#fff; }
+  #nav .zrow { grid-column:1 / span 3; display:flex; gap:4px; } #nav .zrow button { flex:1; height:34px; font-size:12px; }
+  #nav .t { grid-column:1 / span 3; text-align:center; font-size:10px; letter-spacing:.06em; text-transform:uppercase; color:#8a6a3a; }
+  #side { transition:transform .25s ease, opacity .25s ease; }
+  #side.collapsed { transform:translateX(calc(-100% - 20px)); opacity:0; pointer-events:none; }
+  #sideToggle { position:fixed; top:90px; left:0; z-index:6; border:1px solid var(--gold); border-left:0; background:var(--bg); color:var(--maroon);
+    border-radius:0 12px 12px 0; padding:10px 10px 10px 8px; font:inherit; font-size:12px; cursor:pointer; box-shadow:0 4px 12px rgba(0,0,0,.2); }
+  #sideToggle:hover { background:#f6e6c8; }
+  #sideToggle.open { left:268px; padding:10px 8px; }
+  #loading { position:fixed; inset:0; display:flex; align-items:center; justify-content:center; background:#2a1a12; color:#f3d79a; font-family:'Great Vibes',cursive; font-size:40px; z-index:10; }
+  @media (max-width:800px){ #side{ width:190px; font-size:12px; } #info{ width:calc(100% - 24px); top:auto; bottom:50px; max-height:45%; } header h1{font-size:24px;} #disclaimer,#hint{display:none;} }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="loading">Preparing the venue…</div>
+<canvas id="c"></canvas>
+<header>
+  <h1>Anjali ❤ Avinash</h1>
+  <p>Wedding Decor Plan · Praveg Rezort, Silvassa · Jan 2027</p>
+</header>
+
+<button type="button" id="sideToggle" title="Show / hide venue areas">▶ Venue areas</button>
+<div id="side" class="collapsed">
+  <h3>Venue areas</h3>
+  <div id="zlist"></div>
+  <h3 style="margin-top:12px">Hotel building</h3>
+  <div class="row">
+    <button type="button" class="act on" id="fExt">Outside</button>
+    <button type="button" class="act" id="fGround">Ground floor</button>
+    <button type="button" class="act" id="fFirst">1st floor</button>
+  </div>
+  <h3 style="margin-top:12px">View</h3>
+  <div class="row">
+    <button type="button" class="act" id="btnOverview">🏠 Overview</button>
+    <button type="button" class="act" id="btnTour">▶ Guided tour</button>
+  </div>
+  <div class="row">
+    <button type="button" class="act" id="btnNight">🌙 Night lights</button>
+    <button type="button" class="act on" id="btnLabels">🏷 Labels</button>
+    <button type="button" class="act" id="btnSpin">🔄 Rotate</button>
+  </div>
+</div>
+
+<div id="nav">
+  <button type="button" data-a="rotL" title="Rotate left">⟲</button>
+  <button type="button" data-a="up" title="Move forward">▲</button>
+  <button type="button" data-a="rotR" title="Rotate right">⟳</button>
+  <button type="button" data-a="left" title="Move left">◀</button>
+  <button type="button" data-a="home" title="Overview" style="font-size:15px">🏠</button>
+  <button type="button" data-a="right" title="Move right">▶</button>
+  <button type="button" data-a="tiltU" title="Look more from above">⤒</button>
+  <button type="button" data-a="down" title="Move back">▼</button>
+  <button type="button" data-a="tiltD" title="Look more from the side">⤓</button>
+  <div class="zrow"><button type="button" data-a="zin" title="Zoom in">＋ Zoom</button><button type="button" data-a="zout" title="Zoom out">－ Zoom</button></div>
+  <div class="t">Hold to keep moving</div>
+</div>
+<div id="info"><button type="button" class="x" id="infoClose">×</button><div id="infoBody"></div></div>
+<div id="hint">Drag to rotate · Scroll to zoom · Right-drag to pan · Buttons bottom-left (or arrow keys, +/−) · Click an area for details</div>
+<div id="disclaimer">Layout is traced from the Google Maps satellite view of Praveg Rezort (approx. scale). Decor is a 3D mock-up of the couple's reference photos, shown in each area's panel.</div>
+<dialog id="dlg"><img id="dlgImg" alt=""><p id="dlgCap"></p><div style="text-align:center;margin-top:6px"><button type="button" class="act" id="dlgClose">Close</button></div></dialog>
+
+<script>window.IMG = {
+ "booth1": "Images/booth1.jpg",
+ "booth2": "Images/booth2.jpg",
+ "chai": "Images/chai.jpg",
+ "entrance": "Images/entrance.jpg",
+ "haldi": "Images/haldi.jpg",
+ "hotel_gate": "Images/hotel_gate.jpg",
+ "jaymala": "Images/jaymala.jpg",
+ "lawn_gate": "Images/lawn_gate.jpg",
+ "lobby": "Images/lobby.jpg",
+ "main_gate": "Images/main_gate.jpg",
+ "mandap": "Images/mandap.jpg",
+ "mehendi": "Images/mehendi.jpg",
+ "restaurant": "Images/restaurant.jpg",
+ "rice_light": "Images/rice_light.jpg",
+ "sangeet": "Images/sangeet.jpg",
+ "snacks": "Images/snacks.jpg",
+ "tree_light": "Images/tree_light.jpg",
+ "trunk_light": "Images/trunk_light.jpg",
+ "vintage_car": "Images/vintage_car.jpg"
+};</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+
+const IMG = window.IMG;
+// deterministic random so the layout is identical on every load
+let _seed = 7; const rnd = () => (_seed = (_seed * 16807) % 2147483647) / 2147483647;
+
+// ---------- map scale: satellite screenshot pixels → metres ----------
+const K = 0.13; const X = px => (px - 550) * K; const Z = py => (py - 550) * K;
+
+const PHOTO_CAPTIONS = {
+  main_gate:'Welcome stand: main gate of resort', hotel_gate:'Welcome stand: hotel main gate', entrance:'Entrance floral tunnel',
+  rice_light:'Hotel porch', tree_light:'Lights on palm trees', trunk_light:'Lights on tree trunks',
+  vintage_car:'Baraat vintage car', lobby:'Reception lobby backdrop (schedule + urli)', haldi:'Haldi setup',
+  mehendi:'Mehendi set-up', sangeet:'Sangeet stage', mandap:'Mandap', jaymala:'Jaymala stage',
+  lawn_gate:'Lawn gate decor', booth1:'Photo booth 1', booth2:'Photo booth 2', snacks:'Snacks & drinks carts',
+  chai:'Chai / coffee welcome drink stall', restaurant:'Catering decor in restaurant'
+};
+
+const ZONES = [
+  { id:'gate', name:'Gates & Entrance', event:'Arrival · Baraat', color:'#e0663a', floor:'ext',
+    items:['Gate 2 (north, near Lawn 1): grand floral arch with Ganesh ji at the front','Gate 2: welcome board (floral easel with couple photo)','Gate 2: tall pink floral tunnel with red carpet & blossom trees','At the end of the tunnel: Ganesha idol with a solid maroon & gold backdrop; guests turn RIGHT here into Lawn 1','Gate 1 (south, by the gatehouse, towards the hotel): marigold pillars & garland',
+           'Lights wrapped on palm trunks + halogens along the driveway','Baraat: vintage car 🚗 and truck with DJ 🎶 on the road','Generator backup (near gatehouse)'],
+    photos:['main_gate','entrance','trunk_light','tree_light','vintage_car'], cam:[68,15,-60], tgt:[34,2,-41] },
+  { id:'biglawn', name:'Lawn 1 (Big): Jaymala & Reception', event:'Jaymala · Reception', color:'#2f7fd0', floor:'ext',
+    items:['Jaymala stage at the west end: white floral arches, fan sculptures, crystal strings','Ramp (red carpet) for the couple’s walk to the stage','Guests from Gate 2 walk through the floral tunnel to the Lawn 1 floral gate',
+           'Photo Booth 1: “Witnessing Avinash & Anjali’s beginning of forever!”',
+           'Photo Booth 2: “Good Vibes & Wedding Bells, Avinash & Anjali”',
+           'Charity Booth: “Love Multiplies When Shared”, donations to the NGO in the couple’s name (QR code / donation box)',
+           'Starter food carts + Chai & Coffee stall','Hand-held props at the booths: Team Bride / Team Groom / “Can’t pick a side”…','Colour bomb'],
+    photos:['jaymala','lawn_gate','booth1','booth2','snacks','chai'], cam:[36,16,-50], tgt:[-30,1,-53] },
+  { id:'mandap', name:'Lawn 2 (Middle): Mandap', event:'Wedding · Pheras', color:'#d6336c', floor:'ext',
+    items:['Mandap: white & maroon drapes, floral pillars, hanging garlands','Mandap on the east side of the lawn; aisle with petals & lanterns and guests on the west side','Flower doli for the bride’s entry'],
+    photos:['mandap'], cam:[-9,12,-14], tgt:[16,2,-21] },
+  { id:'haldi', name:'Lawn 3 (Side): Haldi', event:'Haldi', color:'#f2c230', floor:'ext',
+    items:['Yellow canopy tent with scalloped edge, hanging lanterns & marigold strings','Yellow arch backdrop with marigold rings & green wall','Yellow stage with orange carpet, low seating for guests','Set faces east so the HOTEL is the background behind the stage','Small lawn next to the parking'],
+    photos:['haldi'], cam:[36,5,21], tgt:[17,2.4,19.2] },
+  { id:'lobby', name:'Hotel Porch & Reception Lobby', event:'Guest welcome · Ground floor', color:'#c08a3e', floor:'ground',
+    items:['Welcome stand at the hotel entrance (draped table, golden spires, floral cascade)','Lobby backdrop: pink floral arch with the event schedule','Urli with floating flowers','Rice lights on the hotel building'],
+    photos:['hotel_gate','lobby','rice_light'], cam:[3,8,-1.5], tgt:[3,1,13] },
+  { id:'restaurant', name:'Restaurant: Wedding Dinner', event:'Wedding dinner · Ground floor', color:'#16a085', floor:'ground',
+    items:['White tiered buffet with pink rose arrangements','Sign board / poster of the bride & groom at the queue','Round dinner tables'],
+    photos:['restaurant'], cam:[-12,10,-8], tgt:[-17,1,11] },
+  { id:'sangeet', name:'Banquet Hall: Sangeet', event:'Sangeet · 1st floor', color:'#8e44ad', floor:'first',
+    items:['Stage at the front of the banquet hall, WITHOUT chhat','Red & cream drape backdrop with fairy lights + “Sangeet Night” neon','Gold lanterns, floral corners, purple uplights','Small raised dance floor in front of the stage, then guest seating','Mehendi set to the right of the seating area'],
+    photos:['sangeet'], cam:[-11,11,0], tgt:[-24,5.5,11] },
+  { id:'mehendi', name:'Banquet Hall: Mehendi Set', event:'Mehendi · 1st floor', color:'#3e9e5a', floor:'first',
+    items:['Banquet hall order: Sangeet stage → dance floor → seating; mehendi set is to the RIGHT of the seating (as seen by guests facing the stage), facing EAST','Big floral ring (red / orange / yellow) with hanging flower strings','Red sofa for the bride, low baithak for mehendi artists'],
+    photos:['mehendi'], cam:[2,12,-5], tgt:[-6,5,7] },
+];
+
+// ---------- renderer / scene ----------
+const canvas = document.getElementById('c');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias:true, preserveDrawingBuffer:true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(45, innerWidth/innerHeight, 0.3, 1500);
+camera.position.set(60, 140, 120);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.target.set(0,0,-5); controls.enableDamping = true;
+controls.maxPolarAngle = Math.PI*0.48; controls.minDistance = 4; controls.maxDistance = 350;
+controls.zoomSpeed = 2.2; controls.panSpeed = 1.4; controls.rotateSpeed = 0.9;
+
+const hemi = new THREE.HemisphereLight(0xdfefff, 0x6a7a3a, 1.2); scene.add(hemi);
+const sun = new THREE.DirectionalLight(0xfff1d8, 2.6);
+sun.position.set(-60, 110, 50); sun.castShadow = true; sun.shadow.mapSize.set(4096, 4096);
+Object.assign(sun.shadow.camera, { left:-95, right:95, top:95, bottom:-95, near:10, far:350 }); sun.shadow.bias = -0.0004;
+scene.add(sun);
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+const bloom = new UnrealBloomPass(new THREE.Vector2(innerWidth, innerHeight), 0, 0.35, 1.05);
+composer.addPass(bloom); composer.addPass(new OutputPass());
+
+// ---------- helpers ----------
+const matCache = {};
+function mat(color, opts={}) { const k = color + JSON.stringify(opts); return matCache[k] ||= new THREE.MeshStandardMaterial({ color, roughness:0.8, ...opts }); }
+function add(mesh, parent, cast=true) { mesh.castShadow = cast; mesh.receiveShadow = true; parent.add(mesh); return mesh; }
+function box(w,h,d,color,x,y,z,parent=scene,opts={}) { const m = new THREE.Mesh(new THREE.BoxGeometry(w,h,d), color.isMaterial?color:mat(color,opts)); m.position.set(x,y+h/2,z); return add(m,parent); }
+function cyl(rt,rb,h,color,x,y,z,parent=scene,seg=12,opts={}) { const m = new THREE.Mesh(new THREE.CylinderGeometry(rt,rb,h,seg), mat(color,opts)); m.position.set(x,y+h/2,z); return add(m,parent); }
+function sphere(r,color,x,y,z,parent=scene,opts={}) { const m = new THREE.Mesh(new THREE.SphereGeometry(r,14,10), mat(color,opts)); m.position.set(x,y,z); return add(m,parent); }
+function flat(w,d,color,x,z,y=0.02,parent=scene) { const m = new THREE.Mesh(new THREE.PlaneGeometry(w,d), color.isMaterial?color:mat(color)); m.rotation.x=-Math.PI/2; m.position.set(x,y,z); m.receiveShadow=true; parent.add(m); return m; }
+function grp(parent, x=0, y=0, z=0, ry=0) { const g = new THREE.Group(); g.position.set(x,y,z); g.rotation.y = ry; parent.add(g); return g; }
+// local → world helper for instanced bits placed inside rotated groups
+const _v = new THREE.Vector3();
+function W(g, x, y, z) { g.updateWorldMatrix(true, false); return _v.set(x,y,z).applyMatrix4(g.matrixWorld).clone(); }
+
+function canvasTex(draw, w=1024, h=512) {
+  const c = document.createElement('canvas'); c.width=w; c.height=h; draw(c.getContext('2d'), w, h);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t;
+}
+function drawCouple(x, cx, base, s) {
+  const skin='#c98d68';
+  // groom (left): cream sherwani, red safa
+  x.fillStyle='#f3e3c0'; x.beginPath(); x.moveTo(cx-1.05*s,base); x.lineTo(cx-0.25*s,base); x.lineTo(cx-0.38*s,base-1.55*s); x.lineTo(cx-0.92*s,base-1.55*s); x.closePath(); x.fill();
+  x.fillStyle='#d4a24c'; x.fillRect(cx-0.68*s,base-1.5*s,0.06*s,1.3*s);
+  x.fillStyle=skin; x.beginPath(); x.arc(cx-0.65*s,base-1.82*s,0.24*s,0,7); x.fill();
+  x.fillStyle='#b3122e'; x.beginPath(); x.ellipse(cx-0.65*s,base-2.0*s,0.27*s,0.15*s,0,0,7); x.fill(); x.fillStyle='#d4a24c'; x.beginPath(); x.arc(cx-0.62*s,base-2.06*s,0.05*s,0,7); x.fill();
+  x.fillStyle='#e8c8a0'; x.beginPath(); x.moveTo(cx-0.92*s,base-0.25*s); x.lineTo(cx-0.38*s,base-0.25*s); x.lineTo(cx-0.4*s,base); x.lineTo(cx-0.9*s,base); x.fill();
+  // bride (right): red lehenga, dupatta, jewellery
+  x.fillStyle='#b3122e'; x.beginPath(); x.moveTo(cx+0.05*s,base); x.lineTo(cx+1.2*s,base); x.lineTo(cx+0.8*s,base-0.95*s); x.lineTo(cx+0.45*s,base-0.95*s); x.closePath(); x.fill();
+  x.fillStyle='#d4a24c'; for (let i=0;i<7;i++){ x.beginPath(); x.arc(cx+0.12*s+i*0.16*s,base-0.12*s,0.04*s,0,7); x.fill(); }
+  x.fillStyle='#c41e3a'; x.fillRect(cx+0.45*s,base-1.5*s,0.36*s,0.58*s);
+  x.fillStyle=skin; x.beginPath(); x.arc(cx+0.63*s,base-1.78*s,0.22*s,0,7); x.fill();
+  x.fillStyle='#2b1a12'; x.beginPath(); x.arc(cx+0.63*s,base-1.86*s,0.22*s,Math.PI,0); x.fill();
+  x.fillStyle='rgba(220,40,70,.55)'; x.beginPath(); x.moveTo(cx+0.38*s,base-1.95*s); x.quadraticCurveTo(cx+0.63*s,base-2.2*s,cx+0.9*s,base-1.95*s); x.lineTo(cx+1.05*s,base-0.6*s); x.lineTo(cx+0.85*s,base-0.95*s); x.lineTo(cx+0.42*s,base-1.5*s); x.fill();
+  x.fillStyle='#d4a24c'; x.beginPath(); x.arc(cx+0.63*s,base-1.5*s,0.12*s,0,Math.PI); x.fill();
+  // hearts
+  x.fillStyle='#e84d7a'; x.font=`${0.35*s}px sans-serif`; x.textAlign='center'; x.fillText('❤',cx,base-2.1*s);
+}
+function textTex(lines, {w=1024,h=512,bg='#fffaf2',fg='#5a1620',border='#d4a24c',transparent=false,couple=0,floral=false}={}) {
+  return canvasTex((x)=>{
+    if (!transparent) { x.fillStyle = bg; x.fillRect(0,0,w,h); if (border) { x.strokeStyle=border; x.lineWidth=12; x.strokeRect(16,16,w-32,h-32); } }
+    x.textAlign='center'; x.textBaseline='middle';
+    if (floral) { for (let i=0;i<60;i++){ const cx=(i%2? w-40-Math.random()*90 : 40+Math.random()*90), cy=40+Math.random()*(h*0.35); x.fillStyle=['#f7c6d4','#e8a0b4','#cfe3c4','#fbe3ea'][i%4]; x.beginPath(); x.arc(cx,cy,8+Math.random()*16,0,7); x.fill(); } }
+    if (couple) { drawCouple(x, w/2, h-40, h*couple/2.4); x.textAlign='center'; x.textBaseline='middle'; }
+    const step = (h*(1-couple)-60)/lines.length;
+    lines.forEach((ln,i)=>{ x.font = `${ln.b?'600':'400'} ${ln.s||48}px ${ln.f||'Poppins'}, sans-serif`; x.fillStyle = ln.c||fg;
+      if (ln.glow) { x.shadowColor = ln.glow; x.shadowBlur = 30; } else x.shadowBlur = 0;
+      x.fillText(ln.t, w/2, 30 + step*(i+0.5)); });
+  }, w, h);
+}
+function board(lines, w, h, parent, x, y, z, ry=0, opts={}) {
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(w,h), new THREE.MeshStandardMaterial({ map:textTex(lines, {w:1024, h:Math.round(1024*h/w), ...opts}), roughness:0.9, side:THREE.DoubleSide, transparent:!!opts.transparent }));
+  m.position.set(x,y,z); m.rotation.y = ry; parent.add(m); return m;
+}
+// arch-topped panel (Shape extrude), origin at bottom-centre
+function archGeo(w, h, depth=0.15) {
+  const s = new THREE.Shape(); const r = w/2;
+  s.moveTo(-r,0); s.lineTo(r,0); s.lineTo(r,h-r); s.absarc(0,h-r,r,0,Math.PI,false); s.lineTo(-r,0);
+  const g = new THREE.ExtrudeGeometry(s, { depth, bevelEnabled:false, curveSegments:24 }); g.translate(0,0,-depth/2); return g;
+}
+function archPanel(w,h,color,parent,x,y,z,ry=0,depth=0.15,opts={}) { const m = new THREE.Mesh(archGeo(w,h,depth), color.isMaterial?color:mat(color,opts)); m.position.set(x,y,z); m.rotation.y=ry; return add(m,parent); }
+// pleated curtain, hanging from top (origin at top-centre)
+function curtain(w,h,color,parent,x,y,z,ry=0,opts={}) {
+  const g = new THREE.PlaneGeometry(w,h,Math.max(8,Math.round(w*8)),1); g.translate(0,-h/2,0);
+  const p = g.attributes.position; for (let i=0;i<p.count;i++) p.setZ(i, Math.sin(p.getX(i)*9)*0.07);
+  g.computeVertexNormals();
+  const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color, roughness:1, side:THREE.DoubleSide, ...opts }));
+  m.position.set(x,y,z); m.rotation.y = ry; return add(m,parent);
+}
+
+// ---- instanced collections (bulbs, flowers, leaves, petals) ----
+const buckets = {}; let BK = 'main';
+const curB = () => (buckets[BK] ||= { b:[], f:[] });
+const bulbs = { push: a => curB().b.push(a) };
+const flowers = { push: a => curB().f.push(a) };
+const bulb = (p,c=0xffd27a) => bulbs.push([p.x,p.y,p.z,c]);
+const flower = (p,c=0xff8c1a,r=0.16) => flowers.push([p.x,p.y,p.z,c,r]);
+const B = (g,x,y,z,c) => bulb(W(g,x,y,z),c);
+const F = (g,x,y,z,c,r) => flower(W(g,x,y,z),c,r);
+const PINK=[0xff7aa8,0xffb3c9,0xffffff,0xe84d7a], REDS=[0xc0142c,0xffffff,0xff6b8a,0x8b0f24], MARI=[0xff8c1a,0xffd23f,0xff6a00],
+      HALDI=[0xffd23f,0xff8c1a,0xffe680], WHITE=[0xffffff,0xfff4e0,0xf2e8ff], GREEN=[0x2e7d32,0x3f8f3a,0x24642a], RING=[0xd7263d,0xff8c1a,0xffd23f,0xff4fa0];
+const pick = a => a[Math.floor(rnd()*a.length)];
+// dense floral cluster around a point (local coords in g)
+const DENS = 1.6, FS = 0.78;
+function cluster(g, x,y,z, rad, n, palette, size=0.14, leaf=true) {
+  n = Math.round(n*DENS); size *= FS;
+  for (let i=0;i<n;i++){ const u=rnd()*2-1, a=rnd()*Math.PI*2, k=Math.sqrt(1-u*u), rr=rad*(0.6+0.4*rnd());
+    F(g, x+rr*k*Math.cos(a), y+rr*u*0.8, z+rr*k*Math.sin(a), (leaf && rnd()<0.25)?pick(GREEN):pick(palette), size*(0.8+rnd()*0.5)); }
+}
+// flowers covering a line segment (for arches, beams, pillars)
+function floralLine(g, a, b, n, palette, rad=0.2, size=0.14) {
+  n = Math.round(n*DENS); size *= FS;
+  for (let i=0;i<n;i++){ const t=rnd(); const ang=rnd()*Math.PI*2, rr=rad*Math.sqrt(rnd());
+    const dir = new THREE.Vector3(b[0]-a[0], b[1]-a[1], b[2]-a[2]); const perp1 = new THREE.Vector3(0,1,0).cross(dir).normalize(); if (perp1.lengthSq()<0.1) perp1.set(1,0,0);
+    const perp2 = dir.clone().cross(perp1).normalize();
+    F(g, a[0]+dir.x*t + (perp1.x*Math.cos(ang)+perp2.x*Math.sin(ang))*rr, a[1]+dir.y*t + (perp1.y*Math.cos(ang)+perp2.y*Math.sin(ang))*rr, a[2]+dir.z*t + (perp1.z*Math.cos(ang)+perp2.z*Math.sin(ang))*rr,
+      rnd()<0.2?pick(GREEN):pick(palette), size*(0.8+rnd()*0.5)); }
+}
+function floralArc(g, cx, cy, z, r, n, palette, rad=0.25, size=0.15, a0=0, a1=Math.PI) {
+  n = Math.round(n*DENS); size *= FS;
+  for (let i=0;i<n;i++){ const a=a0+(a1-a0)*rnd(), rr=r+(rnd()-0.5)*rad*2, dz=(rnd()-0.5)*rad*2;
+    F(g, cx+rr*Math.cos(a), cy+rr*Math.sin(a), z+dz, rnd()<0.2?pick(GREEN):pick(palette), size*(0.8+rnd()*0.5)); }
+}
+function hangingStrand(g, x, ytop, z, len, palette, step=0.16, size=0.09) { for (let y=ytop; y>ytop-len; y-=step) F(g, x, y, z, pick(palette), size); }
+function garlandSag(g, a, b, sag, n, palette, size=0.12) { for (let i=0;i<=n;i++){ const t=i/n; F(g, a[0]+(b[0]-a[0])*t, a[1]+(b[1]-a[1])*t - Math.sin(Math.PI*t)*sag, a[2]+(b[2]-a[2])*t, palette[i%palette.length], size); } }
+function lightString(g, a, b, sag, n, c=0xffe1a0) { for (let i=0;i<=n;i++){ const t=i/n; B(g, a[0]+(b[0]-a[0])*t, a[1]+(b[1]-a[1])*t - Math.sin(Math.PI*t)*sag, a[2]+(b[2]-a[2])*t, c); } }
+function lantern(g, x, z, y=0, s=1) { box(0.3*s,0.45*s,0.3*s,'#c9a24a',x,y,z,g,{metalness:0.5,roughness:0.4}); B(g,x,y+0.22*s,z,0xffc070); }
+function candle(g,x,z,y=0,h=0.3){ cyl(0.05,0.05,h,'#fff8ec',x,y,z,g,8); B(g,x,y+h+0.04,z,0xffb347); }
+
+const nightLights = [];
+function spot(parent, color, x,y,z, dist=20) { const l = new THREE.PointLight(color, 0, dist, 1.3); l.position.set(x,y,z); parent.add(l); nightLights.push(l); return l; }
+
+// zones
+const zoneGroups = {};
+function zoneGroup(id) { const g = new THREE.Group(); g.userData.zone = id; scene.add(g); zoneGroups[id] = g; return g; }
+for (const z of ZONES) zoneGroup(z.id);
+
+// ======================= SITE =======================
+scene.background = new THREE.Color(0xbfdcf2);
+flat(260, 240, '#8f9a62', 10, 0, 0);
+// river + riverfront east of the road
+const river = flat(120, 240, new THREE.MeshStandardMaterial({ color:'#4f7f9a', roughness:0.25, metalness:0.2 }), 130, 0, 0.03);
+flat(14, 240, '#7fae5a', 66, 0, 0.035);
+
+// curved public road along the east
+const roadCurve = new THREE.CatmullRomCurve3([[850,-200],[850,0],[905,200],[935,400],[952,550],[965,800],[980,1090],[985,1300]].map(([px,py])=>new THREE.Vector3(X(px),0,Z(py))));
+function ribbon(curve, width, color, y, offset=0) {
+  const N=120, pos=[], idx=[];
+  for (let i=0;i<=N;i++){ const p=curve.getPoint(i/N), t=curve.getTangent(i/N); const n=new THREE.Vector3(-t.z,0,t.x).normalize();
+    const c=p.clone().addScaledVector(n,offset); pos.push(c.x+n.x*width/2,y,c.z+n.z*width/2, c.x-n.x*width/2,y,c.z-n.z*width/2);
+    if (i<N) { const k=i*2; idx.push(k,k+1,k+2, k+1,k+3,k+2); } }
+  const g=new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos,3)); g.setIndex(idx); g.computeVertexNormals();
+  const m=new THREE.Mesh(g, mat(color,{side:THREE.DoubleSide})); m.receiveShadow=true; scene.add(m); return m;
+}
+ribbon(roadCurve, 9, '#47474c', 0.05);
+ribbon(roadCurve, 0.25, '#f2f2f2', 0.06);
+ribbon(roadCurve, 1.6, '#b9b2a4', 0.055, -5.3);   // footpath
+const roadX = (z) => { let best=null, bd=1e9; for (let i=0;i<=300;i++){ const p=roadCurve.getPoint(i/300); const d=Math.abs(p.z-z); if(d<bd){bd=d;best=p;} } return best.x; };
+// boundary wall along the road with gaps for the two gates
+const GATE1Z = -2.8, GATE2Z = -41;
+for (let z=-75; z<62; z+=2) { if (Math.abs(z-GATE1Z)<4.6 || Math.abs(z-GATE2Z)<6) continue; const x = roadX(z) - 6.4; box(0.5,1.8,2.05,'#e3d6bc',x,0,z); }
+// west & south boundaries
+box(0.5,1.8,140,'#e3d6bc',X(15),0,-5); box(X(860)-X(15),1.8,0.5,'#e3d6bc',(X(15)+X(860))/2-4,0,Z(1080));
+box(X(820)-X(15),1.8,0.5,'#e3d6bc',(X(15)+X(820))/2,0,Z(20));
+
+// paved areas: driveway between Lawn 2 & 3, forecourt, north path, gate-2 path
+const PAVE = '#c9c1b2';
+flat(X(915)-X(500), Z(578)-Z(490), PAVE, (X(915)+X(500))/2, (Z(578)+Z(490))/2, 0.04);
+flat(X(505)-X(410), Z(578)-Z(415), PAVE, (X(505)+X(410))/2, (Z(578)+Z(415))/2, 0.04);
+flat(X(815)-X(765), Z(495)-Z(215), PAVE, (X(815)+X(765))/2, (Z(495)+Z(215))/2, 0.045);
+flat(roadX(GATE2Z)-6.4-X(745)+9, 9, PAVE, (roadX(GATE2Z)-6.4+X(745)-9)/2, GATE2Z, 0.045);
+flat(X(905)-X(600), Z(935)-Z(830), '#77777b', (X(905)+X(600))/2+3, (Z(935)+Z(830))/2, 0.045);  // parking
+
+// ---------- lawns ----------
+function lawn(id, x0, x1, z0, z1) {
+  const g = zoneGroups[id];
+  flat(x1-x0, z1-z0, '#5fa83a', (x0+x1)/2, (z0+z1)/2, 0.06, g);
+  return g;
+}
+const L1 = { x0:X(62), x1:X(745), z0:Z(75), z1:Z(210) };
+const L2 = { x0:X(507), x1:X(760), z0:Z(297), z1:Z(487) };
+const L3 = { x0:X(652), x1:X(837), z0:Z(582), z1:Z(815) };
+lawn('biglawn', L1.x0, L1.x1, L1.z0, L1.z1); lawn('mandap', L2.x0, L2.x1, L2.z0, L2.z1); lawn('haldi', L3.x0, L3.x1, L3.z0, L3.z1);
+
+// ---------- trees (instanced palms + broadleaf) ----------
+const palms = []; const broad = [];
+const palm = (x,z,o={}) => palms.push({ x, z, h:o.h||(7+rnd()*3), lit:!!o.lit, lean:(rnd()-0.5)*0.12 });
+const tree = (x,z,s=1) => broad.push({x,z,s:s*(0.85+rnd()*0.4)});
+// palm rings around lawns 2 and 3
+function ringPalms(L, step, lit) { for (let x=L.x0; x<=L.x1+0.1; x+=step) { palm(x, L.z0-1.2, {lit}); palm(x, L.z1+1.2, {lit}); }
+  for (let z=L.z0+step; z<L.z1; z+=step) { palm(L.x0-1.2, z, {lit}); palm(L.x1+1.2, z, {lit}); } }
+ringPalms(L2, 5.5, true); ringPalms(L3, 6, true);
+for (let x=L1.x0+2; x<L1.x1; x+=9) { if (x<6) palm(x, L1.z1+2.6, {lit:true}); palm(x+3, L1.z0-2, {lit:false}); }
+for (let z=Z(265); z<Z(470); z+=6) palm(X(830), z, {lit:true});            // along north path
+for (let z=Z(60); z<Z(1050); z+=5) { tree(X(40)+rnd()*4, z, 1.1); palm(X(150)+rnd()*6, z+2, {}); }
+for (let x=X(120); x<X(900); x+=4.5) { tree(x, Z(985)+rnd()*6, 1.2); if (rnd()<0.6) palm(x+2, Z(905)+rnd()*4, {}); }
+for (let x=X(60); x<X(780); x+=5) tree(x, Z(25)+rnd()*3, 1);
+for (let i=0;i<14;i++) palm(X(160)+rnd()*20, Z(280)+i*6.5, {});
+
+// ---------- HOTEL BUILDING ----------
+function facadeTex(wall='#efe4cf', win='#5d7f99', frame='#c9a64a') {
+  return canvasTex((x,w,h)=>{ x.fillStyle=wall; x.fillRect(0,0,w,h); x.fillStyle=frame; x.fillRect(0,h-14,w,14);
+    x.fillStyle=win; x.fillRect(w*0.18,h*0.22,w*0.64,h*0.5); x.fillStyle='rgba(255,255,255,.25)'; x.fillRect(w*0.18,h*0.22,w*0.3,h*0.5);
+    x.fillStyle='#ddd2bb'; x.fillRect(w*0.12,h*0.74,w*0.76,h*0.06); }, 128, 128);
+}
+const facade = facadeTex();
+function building(x0,x1,z0,z1,floors,flH=3.5,{roof='#cfc6b4', tex=facade}={}) {
+  const w=x1-x0, d=z1-z0, h=floors*flH;
+  const mk=(rx,ry)=>{ const t=tex.clone(); t.needsUpdate=true; t.wrapS=t.wrapT=THREE.RepeatWrapping; t.repeat.set(rx,ry); return new THREE.MeshStandardMaterial({ map:t, roughness:0.85 }); };
+  const mx=mk(Math.max(1,Math.round(d/4)),floors), mz=mk(Math.max(1,Math.round(w/4)),floors), mr=mat(roof);
+  const m = new THREE.Mesh(new THREE.BoxGeometry(w,h,d), [mx,mx,mr,mr,mz,mz]); m.position.set((x0+x1)/2,h/2,(z0+z1)/2); add(m, scene);
+  box(w+0.4,0.3,d+0.4,'#d9d2c4',(x0+x1)/2,h,(z0+z1)/2);
+  // solar panels / roof units like the satellite
+  for (let i=0;i<Math.floor(w/7);i++) box(3.5,0.4,Math.min(5,d*0.4),'#6c7a8c',x0+3.5+i*7,h+0.5,(z0+z1)/2,scene,{metalness:0.5,roughness:0.3});
+  return { h };
+}
+const HA = building(X(225),X(335),Z(290),Z(860),4);            // west room wing
+const HB = building(X(335),X(440),Z(270),Z(420),4);            // north block
+const HE = building(X(335),X(410),Z(420),Z(575),2,3.5,{roof:'#e6dcc6'}); // terrace block
+const HD = building(X(265),X(610),Z(690),Z(880),3);            // south room block
+// rice lights on facades
+function riceFacade(x0,x1,z,top,bottom,dir=1){ for (let x=x0; x<=x1; x+=0.8) for (let y=top; y>bottom+Math.sin(x*0.7)*1.2; y-=0.5) bulbs.push([x,y,z+0.12*dir,0xffd36b]); }
+function riceFacadeX(z0,z1,x,top,bottom,dir=1){ for (let z=z0; z<=z1; z+=0.8) for (let y=top; y>bottom+Math.sin(z*0.7)*1.2; y-=0.5) bulbs.push([x+0.12*dir,y,z,0xffd36b]); }
+riceFacadeX(Z(270)+0.5, Z(420)-0.5, X(440), HB.h-0.2, HB.h-6, 1);
+riceFacade(X(225)+0.5, X(335)-0.5, Z(290), HA.h-0.2, HA.h-6, -1);
+
+// Main block C (lobby + restaurant on ground floor, banquet hall on 1st floor), with cut-away floors
+const C = { x0:X(335), x1:X(640), z0:Z(575), z1:Z(690) };
+const GF_H = 4.5, FF_H = 5, TOP_H = 3.6;
+const hotel = { gfFront:[], ffGroup:new THREE.Group(), ffFront:[], top:new THREE.Group(), gfInt:new THREE.Group(), ffInt:new THREE.Group() };
+scene.add(hotel.ffGroup, hotel.top);
+{
+  const cx=(C.x0+C.x1)/2, cz=(C.z0+C.z1)/2, w=C.x1-C.x0, d=C.z1-C.z0;
+  const wallMat = (rx) => { const t=facade.clone(); t.needsUpdate=true; t.wrapS=t.wrapT=THREE.RepeatWrapping; t.repeat.set(rx,1); return new THREE.MeshStandardMaterial({ map:t, roughness:0.85 }); };
+  const wm = wallMat(Math.round(w/4)), wmd = wallMat(Math.round(d/4));
+  // ground floor
+  box(w,0.3,d,'#d9cdb6',cx,0,cz);
+  box(w,GF_H,0.3,wm,cx,0,C.z1-0.15);                         // south wall
+  box(0.3,GF_H,d,wmd,C.x0+0.15,0,cz); box(0.3,GF_H,d,wmd,C.x1-0.15,0,cz);
+  // north (front) wall with glass entrance — hidden in cut-away
+  hotel.gfFront.push(box(w/2-7,GF_H,0.3,wm,C.x0+(w/2-7)/2,0,C.z0+0.15), box(w/2-7,GF_H,0.3,wm,C.x1-(w/2-7)/2,0,C.z0+0.15));
+  hotel.gfFront.push(box(14,GF_H,0.15,'#9fc2d6',cx,0,C.z0+0.15,scene,{transparent:true,opacity:0.45,metalness:0.3,roughness:0.1}));
+  box(0.3,GF_H,d,'#efe4cf',-6.5,0,cz,hotel.gfInt);            // lobby / restaurant partition
+  scene.add(hotel.gfInt);
+  // first floor (banquet)
+  const ff = hotel.ffGroup;
+  box(w,0.35,d,'#cdbfa5',cx,GF_H,cz,ff);
+  box(w,FF_H,0.3,wm,cx,GF_H,C.z1-0.15,ff);
+  box(0.3,FF_H,d,wmd,C.x0+0.15,GF_H,cz,ff); box(0.3,FF_H,d,wmd,C.x1-0.15,GF_H,cz,ff);
+  hotel.ffFront.push(box(w,FF_H,0.3,wm,cx,GF_H,C.z0+0.15,ff));
+  ff.add(hotel.ffInt);
+  hotel.ffFront.push(board([{t:'Banquet Hall · 1st floor',s:64,b:1}],8,1,ff,cx-8,GF_H+FF_H-1,C.z0-0.05,Math.PI,{}));
+  // top floor + roof
+  const top = hotel.top;
+  box(w,TOP_H,d,'#efe4cf',cx,GF_H+FF_H,cz,top).material = [wmd,wmd,mat('#cfc6b4'),mat('#cfc6b4'),wm,wm];
+  box(w+0.5,0.3,d+0.5,'#d9d2c4',cx,GF_H+FF_H+TOP_H,cz,top);
+  for (let i=0;i<6;i++) box(4,0.4,5,'#6c7a8c',C.x0+4+i*7.5,GF_H+FF_H+TOP_H+0.5,cz,top,{metalness:0.5,roughness:0.3});
+  // rice lights cascading down the front of block C
+  BK = 'cfront';
+  for (let x=C.x0+0.5; x<=C.x1-0.5; x+=0.7) for (let y=GF_H+FF_H+TOP_H-0.1; y>GF_H+0.6+Math.sin(x*0.5)*1.0; y-=0.45) { const b=[x,y,C.z0-0.1,0xffd36b]; bulbs.push(b); }
+  for (let x=C.x0; x<=C.x1; x+=0.35) bulbs.push([x, GF_H+FF_H+TOP_H+0.55, C.z0-0.2, 0xfff0b0]);
+  BK = 'main';
+
+  // ---- PORCH (as in the real Praveg porch photo) ----
+  const pg = zoneGroups.lobby;
+  box(13,1.4,6.5,'#b8c3cc',0,GF_H-0.6,C.z0-3.1,pg,{metalness:0.2});
+  box(13.2,0.2,6.7,'#c9a64a',0,GF_H-0.7,C.z0-3.1,pg);
+  cyl(0.3,0.3,GF_H-0.6,'#cfd6dc',-3.5,0,C.z0-5.7,pg,16,{metalness:0.8,roughness:0.25});
+  cyl(0.3,0.3,GF_H-0.6,'#cfd6dc',3.5,0,C.z0-5.7,pg,16,{metalness:0.8,roughness:0.25});
+  board([{t:'PRAVEG',s:150,b:1,c:'#c0392b'},{t:'Rezort',s:110,f:'Great Vibes',c:'#5a1620'}],3.4,1.3,pg,0,GF_H+0.1,C.z0-6.37,Math.PI,{bg:'#b8c3cc',border:null});
+  garlandSag(pg,[-6.4,GF_H-0.65,C.z0-6.45],[6.4,GF_H-0.65,C.z0-6.45],0.7,40,MARI,0.12);
+  for (let k=0;k<6;k++) hangingStrand(pg, -6+k*2.4, GF_H-0.7, C.z0-6.45, 1.3, MARI, 0.13, 0.08);
+}
+
+// ======================= DECOR BUILDERS =======================
+
+// Welcome easel (main gate reference): wooden easel, floral cascade top-left & base
+function welcomeEasel(parent, x, z, ry, lines, palette=REDS) {
+  const g = grp(parent, x, 0, z, ry);
+  const legM = mat('#a87a4a');
+  [[-0.5,0.25],[0.5,0.25]].forEach(([lx,lz])=>{ const l=new THREE.Mesh(new THREE.BoxGeometry(0.07,2.4,0.07),legM); l.position.set(lx,1.15,lz); l.rotation.x=-0.12; add(l,g); });
+  const bl=new THREE.Mesh(new THREE.BoxGeometry(0.07,2.4,0.07),legM); bl.position.set(0,1.15,-0.35); bl.rotation.x=0.25; add(bl,g);
+  box(1.3,0.05,0.12,'#a87a4a',0,0.75,0.3,g);
+  const bd = board(lines, 1.25, 1.65, g, 0, 1.65, 0.36, 0, { bg:'#fffaf4', border:'#d4a24c', h:1350, couple:0.42, floral:true }); bd.rotation.x=-0.12;
+  cluster(g, -0.6, 2.4, 0.4, 0.35, 60, palette); cluster(g, -0.62, 1.9, 0.42, 0.22, 25, palette); cluster(g, -0.4, 2.55, 0.42, 0.2, 20, palette);
+  cluster(g, 0.2, 0.85, 0.4, 0.35, 60, palette); cluster(g, -0.25, 0.75, 0.45, 0.25, 30, palette);
+  return g;
+}
+// Hotel-gate welcome stand: draped round table, golden spire urns, floral cascade, pink board
+function bridesStand(parent, x, z, ry) {
+  const g = grp(parent, x, 0, z, ry);
+  const drape = new THREE.Mesh(new THREE.CylinderGeometry(0.35,0.7,1.1,20,1,true), mat('#efe2b8',{side:THREE.DoubleSide})); drape.position.set(-0.6,0.55,0); add(drape,g);
+  cyl(0.38,0.38,0.05,'#efe2b8',-0.6,1.1,0,g,20);
+  cluster(g,-0.6,1.4,0,0.4,70,[0xfff4e0,0xffc9d6,0xf7d9a8,0xff9fb8]); cluster(g,-0.2,1.7,0.1,0.25,30,[0xfff4e0,0xffc9d6]);
+  welcomeEasel(g, 0.35, 0.1, 0, [{t:'Welcome',s:150,f:'Great Vibes',c:'#b04a6a'},{t:'to the wedding of',s:56,c:'#8a5a6a'},{t:'Anjali & Avinash',s:110,f:'Great Vibes',c:'#b04a6a'},{t:'Jan 2027',s:60,c:'#8a5a6a'}], PINK);
+  // golden spire urns (stacked turned shapes)
+  [[1.15,0.1,1.9],[1.45,-0.2,1.5],[0.95,-0.3,1.2]].forEach(([sx,sz,h])=>{
+    const pts=[]; for (let i=0;i<=24;i++){ const t=i/24; pts.push(new THREE.Vector2(0.08+0.12*Math.abs(Math.sin(t*Math.PI*3))*(1-t)+0.02, t*h)); } pts.push(new THREE.Vector2(0,h+0.25));
+    const m=new THREE.Mesh(new THREE.LatheGeometry(pts,16), mat('#d4a24c',{metalness:0.8,roughness:0.3})); m.position.set(sx,0,sz); add(m,g); });
+  cluster(g, 0.9, 0.3, 0.3, 0.4, 70, [0xfff4e0,0xffc9d6,0xff9fb8,0xf7d9a8]);
+  return g;
+}
+// Pink floral tunnel entrance with red carpet and blossom trees
+function floralTunnel(parent, x0, x1, z, n, H=3.1, gapX=null) {
+  const g = parent;
+  flat(Math.abs(x1-x0)+2, 2.2, '#c62828', (x0+x1)/2, z, 0.07, g);
+  for (let i=0;i<n;i++){ const x = x0 + (x1-x0)*i/(n-1); const a = grp(g, x, 0, z, Math.PI/2);
+    [[-1.5],[1.5]].forEach(([px])=>{ cyl(0.18,0.18,H,'#ffffff',px,0,0,a,10); curtain(0.75,H-0.5,'#ffffff',a,px,H-0.1,0.05,0,{transparent:true,opacity:0.85});
+      cyl(0.32,0.26,0.5,'#ffffff',px,0,0.45,a,16); cluster(a,px,0.75,0.45,0.32,30,PINK); });
+    box(3.4,0.32,0.45,'#ffffff',0,H,0,a);
+    // dense rose & carnation cover on the beam (thicker at the top corners, like the photo)
+    floralLine(a,[-1.75,H+0.2,0],[1.75,H+0.2,0],170,PINK,0.32,0.13);
+    cluster(a,-1.6,H+0.15,0,0.55,60,PINK); cluster(a,1.6,H+0.15,0,0.55,60,PINK);
+    floralLine(a,[-1.55,0.3,0],[-1.55,H,0],110,PINK,0.27,0.13); floralLine(a,[1.55,0.3,0],[1.55,H,0],110,PINK,0.27,0.13);
+    // hanging red rose balls + strands
+    if (i < n-1) { sphere(0.3,'#c0142c',0,H-0.9,0,a); cluster(a,0,H-0.9,0,0.3,25,[0xc0142c,0xa30f25],0.12,false); box(0.015,0.75,0.015,'#888',0,H-0.6,0,a); }
+    for (let k=0;k<7;k++) hangingStrand(a,-1.2+k*0.4,H-0.05,0.12,0.5+0.35*Math.abs(Math.sin(k*1.3)),[0xffffff,0xff9fb8],0.11,0.06);
+    cluster(a,-1.7,0.3,0.1,0.5,50,PINK); cluster(a,1.7,0.3,0.1,0.5,50,PINK);
+  }
+  // cherry-blossom trees alongside (skip where guests turn into the lawn)
+  for (let i=0;i<n;i++){ const x = x0 + (x1-x0)*(i+0.5)/n; [-2.8,2.8].forEach(dz=>{ if (gapX!==null && dz<0 && Math.abs(x-gapX)<3) return; cyl(0.08,0.13,H-0.3,'#6b4a2b',x,0,z+dz,g,6);
+    for (let k=0;k<70;k++){ const u=rnd()*2-1, a=rnd()*Math.PI*2, kk=Math.sqrt(1-u*u); F(g, x+1.2*kk*Math.cos(a), H+0.2+0.9*u, z+dz+1.2*kk*Math.sin(a), pick([0xffb7d0,0xff9fc0,0xffd6e4,0xffffff]), 0.15); } }); }
+  // petals on the carpet
+  for (let i=0;i<Math.abs(x1-x0)*10;i++) F(g, Math.min(x0,x1)+rnd()*Math.abs(x1-x0), 0.09, z+(rnd()-0.5)*1.8, pick([0xff6b8a,0xffffff,0xff9fb8]), 0.04);
+}
+// Ganesha idol with a solid backdrop (end of the entrance walkway)
+function ganeshaShrine(parent, x, z, ry) {
+  const g = grp(parent, x, 0, z, ry);
+  const GOLD = mat('#d4a24c',{metalness:0.65,roughness:0.3}), IDOL = mat('#e89a3c',{metalness:0.45,roughness:0.35}), RED = mat('#b3122e');
+  const limb = (a,b,r,m) => { const v=new THREE.Vector3(b[0]-a[0],b[1]-a[1],b[2]-a[2]); const c=new THREE.Mesh(new THREE.CylinderGeometry(r,r*0.9,v.length(),12),m); c.position.set((a[0]+b[0])/2,(a[1]+b[1])/2,(a[2]+b[2])/2); c.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),v.normalize()); return add(c,g); };
+  const ell = (r,sx,sy,sz,m,px,py,pz) => { const e=new THREE.Mesh(new THREE.SphereGeometry(r,24,16),m); e.scale.set(sx,sy,sz); e.position.set(px,py,pz); return add(e,g); };
+  // platform + solid backdrop (maroon arch with gold border and pattern)
+  box(5.2,0.45,3.2,'#f4ead8',0,0,0.3,g); box(5.4,0.08,3.4,'#c9a24a',0,0.45,0.3,g);
+  archPanel(5.0,6.6,GOLD,g,0,0.45,-1.25,0,0.2);
+  const pat = canvasTex((c,w,h)=>{ c.fillStyle='#7a1f2b'; c.fillRect(0,0,w,h); c.strokeStyle='rgba(212,162,76,.55)'; c.lineWidth=3;
+    for (let i=0;i<9;i++) for (let j=0;j<14;j++){ c.beginPath(); c.arc(i*64+32,j*64+32,18,0,7); c.stroke(); c.beginPath(); c.moveTo(i*64+32,j*64+8); c.lineTo(i*64+56,j*64+32); c.lineTo(i*64+32,j*64+56); c.lineTo(i*64+8,j*64+32); c.closePath(); c.stroke(); } }, 576, 896);
+  archPanel(4.5,6.2,new THREE.MeshStandardMaterial({map:pat,roughness:0.8}),g,0,0.45,-1.1,0,0.15);
+  // aura / chakra behind the head
+  const aura = new THREE.Mesh(new THREE.CircleGeometry(1.15,48), mat('#b5401f')); aura.position.set(0,3.75,-1.0); g.add(aura);
+  const ring = new THREE.Mesh(new THREE.TorusGeometry(1.2,0.07,8,48), GOLD); ring.position.set(0,3.75,-0.98); g.add(ring);
+  for (let i=0;i<24;i++){ const a=i/24*Math.PI*2; const r=new THREE.Mesh(new THREE.ConeGeometry(0.07,0.32,6), GOLD); r.position.set(1.42*Math.cos(a),3.75+1.42*Math.sin(a),-0.98); r.rotation.z=a-Math.PI/2; g.add(r); }
+  // floral frame on the backdrop + hanging marigold strings
+  floralArc(g,0,0.45+6.2-2.25,-0.95,2.3,320,[0xff8c1a,0xffd23f,0xffffff,0xd6336c],0.18,0.12,0,Math.PI);
+  floralLine(g,[-2.3,0.6,-0.95],[-2.3,4.4,-0.95],130,[0xff8c1a,0xffd23f,0xffffff],0.18,0.12);
+  floralLine(g,[2.3,0.6,-0.95],[2.3,4.4,-0.95],130,[0xff8c1a,0xffd23f,0xffffff],0.18,0.12);
+  for (let k=0;k<6;k++){ hangingStrand(g,-1.9+k*0.18,6.0-k*0.25,-0.85,1.8,[0xff8c1a,0xffd23f],0.12,0.07); hangingStrand(g,1.9-k*0.18,6.0-k*0.25,-0.85,1.8,[0xff8c1a,0xffd23f],0.12,0.07); }
+  // lotus pedestal
+  cyl(0.95,1.05,0.55,'#f6efe4',0,0.45,0,g,32); cyl(1.0,1.0,0.08,'#d4a24c',0,1.0,0,g,32);
+  for (let i=0;i<16;i++){ const a=i/16*Math.PI*2; const p=ell(0.28,1,0.45,0.6,mat(i%2?'#f48fb1':'#f8bbd0'),1.0*Math.cos(a),1.08,1.0*Math.sin(a)); p.rotation.y=-a; }
+  // idol: seated Ganesha
+  ell(0.6,1.25,0.42,0.85,RED,0,1.4,0.1);                 // folded legs in red dhoti
+  ell(0.25,1,0.6,1.2,IDOL,-0.42,1.38,0.55); ell(0.25,1,0.6,1.2,IDOL,0.42,1.38,0.55); // knees / feet
+  ell(0.56,1,1.02,0.9,IDOL,0,2.0,0.05);                   // belly
+  const sash = new THREE.Mesh(new THREE.TorusGeometry(0.5,0.05,8,32), GOLD); sash.position.set(0,1.82,0.05); sash.rotation.x=Math.PI/2; sash.scale.set(1.05,0.95,1); g.add(sash);
+  ell(0.44,1.1,0.9,0.85,IDOL,0,2.55,-0.02);               // chest
+  ell(0.45,1,1.02,0.95,IDOL,0,3.2,0.05);                  // head
+  // big ears
+  [-1,1].forEach(sd=>{ const e=ell(0.42,0.18,1.0,0.85,IDOL,sd*0.55,3.12,-0.05); e.rotation.y=sd*0.35; const ei=ell(0.3,0.1,0.85,0.7,mat('#f2b56a'),sd*0.6,3.12,0.02); ei.rotation.y=sd*0.35; });
+  // crown (mukut)
+  const crown=new THREE.Mesh(new THREE.ConeGeometry(0.32,0.75,20),GOLD); crown.position.set(0,3.9,0.0); add(crown,g);
+  cyl(0.36,0.36,0.14,'#d4a24c',0,3.5,0.0,g,24,{metalness:0.65,roughness:0.3}); sphere(0.08,'#c0142c',0,3.6,0.36,g);
+  // eyes, tilak
+  [-0.16,0.16].forEach(ex=>{ sphere(0.05,'#ffffff',ex,3.3,0.45,g); sphere(0.028,'#111111',ex,3.3,0.49,g); });
+  box(0.04,0.16,0.02,'#c0142c',0,3.42,0.47,g);
+  // trunk curling to the left, tusk
+  const tc=new THREE.CatmullRomCurve3([[0,3.12,0.44],[0.02,2.85,0.6],[0.0,2.55,0.6],[-0.12,2.3,0.52],[-0.3,2.22,0.45],[-0.38,2.32,0.42]].map(v=>new THREE.Vector3(...v)));
+  add(new THREE.Mesh(new THREE.TubeGeometry(tc,32,0.1,12,false),IDOL),g); sphere(0.1,'#e89a3c',-0.38,2.32,0.42,g);
+  const tusk=new THREE.Mesh(new THREE.ConeGeometry(0.045,0.28,8),mat('#fff8ec')); tusk.position.set(0.17,2.95,0.48); tusk.rotation.x=Math.PI*0.65; add(tusk,g);
+  // four arms: upper hands hold axe & lotus, lower right blesses, lower left holds modak
+  limb([-0.45,2.65,0],[-0.9,2.9,0.25],0.1,IDOL); limb([-0.9,2.9,0.25],[-1.0,3.4,0.3],0.085,IDOL);
+  limb([0.45,2.65,0],[0.9,2.9,0.25],0.1,IDOL); limb([0.9,2.9,0.25],[1.0,3.4,0.3],0.085,IDOL);
+  box(0.04,0.5,0.04,'#8a5a2b',-1.0,3.3,0.32,g); box(0.25,0.15,0.03,'#c0c6cc',-1.0,3.8,0.32,g,{metalness:0.9,roughness:0.2});   // axe
+  cluster(g,1.0,3.55,0.32,0.15,18,[0xf48fb1,0xffffff],0.12,false);                                            // lotus
+  limb([-0.5,2.4,0.1],[-0.65,2.0,0.55],0.1,IDOL); limb([0.5,2.4,0.1],[0.62,2.25,0.6],0.1,IDOL);
+  const palm=ell(0.16,0.9,1.1,0.3,IDOL,0.66,2.42,0.68);                                                        // blessing hand
+  cyl(0.18,0.12,0.12,'#d4a24c',-0.66,1.95,0.62,g,16,{metalness:0.65,roughness:0.3}); [[-0.7,0.6],[-0.6,0.66],[-0.66,0.56]].forEach(([mx,mz])=>sphere(0.07,'#fff4dc',mx,2.12,mz,g));
+  // flower garland around the neck and jewellery
+  for (let i=0;i<40;i++){ const t=i/39, a=Math.PI*(0.05+0.9*t); F(g, 0.55*Math.cos(a)*-1, 2.62-0.45*Math.sin(a), 0.32+0.08*Math.sin(a), i%3?0xff8c1a:0xffffff, 0.06); }
+  const neck=new THREE.Mesh(new THREE.TorusGeometry(0.38,0.035,8,32),GOLD); neck.position.set(0,2.8,0.08); neck.rotation.x=Math.PI/2.4; g.add(neck);
+  // mooshak (mouse) at the front, offering of modaks, diyas
+  ell(0.16,1.4,0.9,1,mat('#8a8a8a'),0.75,0.62,1.25); sphere(0.06,'#8a8a8a',0.95,0.66,1.3,g);
+  cyl(0.28,0.22,0.1,'#d4a24c',-0.6,0.45,1.3,g,16,{metalness:0.65,roughness:0.3}); for (let i=0;i<6;i++) sphere(0.07,'#fff4dc',-0.6+(i%3-1)*0.12,0.6+Math.floor(i/3)*0.08,1.3+(i%2)*0.08-0.04,g);
+  for (let i=0;i<9;i++){ const dx=-2.2+i*0.55; cyl(0.08,0.05,0.06,'#a0522d',dx,0.45,1.75,g,10); B(g,dx,0.58,1.75,0xffa040); }
+  // tall brass samai lamps either side
+  [-2.1,2.1].forEach(sx=>{ cyl(0.25,0.32,0.12,'#d4a24c',sx,0.45,0.6,g,16,{metalness:0.7,roughness:0.3}); cyl(0.05,0.07,1.7,'#d4a24c',sx,0.57,0.6,g,10,{metalness:0.7,roughness:0.3});
+    cyl(0.28,0.18,0.1,'#d4a24c',sx,2.25,0.6,g,16,{metalness:0.7,roughness:0.3}); for (let k=0;k<5;k++){ const a=k/5*Math.PI*2; B(g,sx+0.24*Math.cos(a),2.42,0.6+0.24*Math.sin(a),0xffa040); }
+    cluster(g,sx,0.6,1.2,0.4,40,[0xff8c1a,0xffd23f]); });
+  board([{t:'॥ श्री गणेशाय नमः ॥',s:110,b:1,c:'#ffde8a'}],2.4,0.38,g,0,0.06,1.92,0,{bg:'#7a1f2b',border:'#d4a24c',h:166}).position.set(0,0.24,1.92);
+  spot(g, 0xffd6a0, 0, 4.5, 3.2, 12);
+  return g;
+}
+// Lobby backdrop: white fluted arch panel, pink drape, floral columns, pedestals, candles
+function lobbyBackdrop(parent, x, y, z, ry) {
+  const g = grp(parent, x, y, z, ry);
+  cyl(1.9,1.9,0.12,'#f7e4ea',0,0,0.6,g,40);
+  archPanel(2.8,3.4,'#fbf6f2',g,0,0.1,0,0,0.2);
+  for (let i=-6;i<=6;i++) box(0.06,2.2,0.05,'#eee6df',i*0.2,0.15,0.12,g);
+  const sb = board([{t:'Anjali ❤ Avinash',s:96,f:'Great Vibes',c:'#c2557a'},{t:'Haldi · Lawn 3 (side lawn)',s:42,c:'#7a4a5a'},{t:'Mehendi & Sangeet · Banquet (1st floor)',s:38,c:'#7a4a5a'},{t:'Jaymala · Lawn 1   |   Pheras · Lawn 2',s:38,c:'#7a4a5a'},{t:'Dinner · Restaurant',s:42,c:'#7a4a5a'}],2.1,1.5,g,0,2.25,0.13,0,{bg:'#fbf6f2',border:null,h:730});
+  curtain(1.5,3.6,'#f2a7bd',g,1.0,3.7,0.2,0.2);
+  floralLine(g,[-1.6,0.2,0.3],[-1.4,3.2,0.3],160,[0xc2185b,0xe84d7a,0xff9fb8,0xffffff],0.38,0.14);
+  floralLine(g,[1.6,0.2,0.3],[1.5,2.6,0.3],130,[0xc2185b,0xe84d7a,0xff9fb8,0xffffff],0.38,0.14);
+  cyl(0.35,0.35,1.0,'#ffffff',-0.9,0.1,0.9,g,24); cyl(0.3,0.3,0.7,'#ffffff',-0.3,0.1,1.1,g,24);
+  cluster(g,-0.9,1.25,0.9,0.3,30,[0xff9fb8,0xffffff,0xc2185b]);
+  for (let i=0;i<9;i++) candle(g, -1.5+i*0.38, 1.45+Math.sin(i)*0.2, 0.1, 0.2+0.2*rnd());
+  return g;
+}
+// Urli: brass bowl with floating flowers
+function urli(parent, x, z, y=0) {
+  const g = grp(parent, x, y, z);
+  const pts=[]; for (let i=0;i<=12;i++){ const t=i/12; pts.push(new THREE.Vector2(0.25+0.75*Math.sin(t*Math.PI/2), t*0.35)); }
+  add(new THREE.Mesh(new THREE.LatheGeometry(pts,28), mat('#b5862f',{metalness:0.8,roughness:0.3,side:THREE.DoubleSide})),g);
+  cyl(0.3,0.4,0.25,'#8a6a3a',0,-0.25,0,g,16); g.position.y = y+0.25;
+  flat(1.8,1.8,new THREE.MeshStandardMaterial({color:'#6fa8c8',roughness:0.1}),0,0,0.3,g).geometry = new THREE.CircleGeometry(0.95,28);
+  for (let i=0;i<22;i++){ const a=rnd()*Math.PI*2, r=rnd()*0.8; F(g, r*Math.cos(a), 0.33, r*Math.sin(a), pick([0xffd23f,0xff6b8a,0xffffff,0xff8c1a]), 0.1); }
+  for (let i=0;i<8;i++){ const a=i/8*Math.PI*2; candle(g, 0.55*Math.cos(a), 0.55*Math.sin(a), 0.3, 0.1); }
+}
+// Square floral lawn gate with hanging garlands (lawn_gate reference)
+function squareFloralGate(parent, x, z, ry, w=4.2, h=4.2) {
+  const g = grp(parent, x, 0, z, ry);
+  [[-w/2],[w/2]].forEach(([px])=>{ box(0.6,h,0.6,'#e9e2cf',px,0,0,g); floralLine(g,[px,0.1,0],[px,h,0],260,[0xffffff,0xfff4c2,0xffe066,0xf6f0d8],0.45,0.14); });
+  box(w+0.6,0.6,0.6,'#e9e2cf',0,h-0.3,0,g); floralLine(g,[-w/2-0.3,h,0],[w/2+0.3,h,0],260,[0xffffff,0xfff4c2,0xffe066,0xf6f0d8],0.45,0.14);
+  for (let s=0;s<4;s++) garlandSag(g,[-w/2+0.3,h-0.5-s*0.05,0.35-s*0.08],[w/2-0.3,h-0.5-s*0.05,0.35-s*0.08],0.7+s*0.25,26,[0xffe066,0xffffff,0xfff4c2],0.1);
+  for (let k=0;k<9;k++) hangingStrand(g, -w/2+0.5+k*(w-1)/8, h-0.6, -0.2, 1.0+0.4*Math.sin(k), [0xffe066,0xffffff], 0.14, 0.08);
+  cluster(g,-w/2-0.6,0.3,0.5,0.6,70,[0xffffff,0xffd6e0,0xff9fb8]); cluster(g,w/2+0.6,0.3,0.5,0.6,70,[0xffffff,0xffd6e0,0xff9fb8]);
+  return g;
+}
+// Jaymala stage (album reference): white stage, 3 floral arches, fan sculptures, crystal strings, sofa
+function jaymalaStage(parent, x, z, ry) {
+  const g = grp(parent, x, 0, z, ry);
+  box(12,1.0,7,'#fbf7f2',0,0,0,g); box(4,0.5,1.2,'#fbf7f2',0,0,4.1,g);
+  flat(11.6,6.6,'#f3d6df',0,0,1.02,g);
+  // three arches at the back
+  [[-3.8,3.2,4.4],[0,4.2,5.6],[3.8,3.2,4.4]].forEach(([ax,aw,ah])=>{
+    archPanel(aw, ah, mat('#ffffff',{emissive:'#ffffff',emissiveIntensity:0.3}), g, ax, 1.0, -3.1, 0, 0.25);
+    floralArc(g, ax, 1.0+ah-aw/2, -2.9, aw/2, 180, [0xffffff,0xffc9d6,0xff7aa8,0xf7e7f0], 0.25, 0.15, 0, Math.PI);
+    floralLine(g,[ax-aw/2,1.0,-2.9],[ax-aw/2,1.0+ah-aw/2,-2.9],70,[0xffffff,0xffc9d6,0xff7aa8],0.22,0.14);
+    floralLine(g,[ax+aw/2,1.0,-2.9],[ax+aw/2,1.0+ah-aw/2,-2.9],70,[0xffffff,0xffc9d6,0xff7aa8],0.22,0.14);
+    // crystal strands inside arches
+    for (let k=0;k<9;k++){ const sx=ax-aw/2+0.3+k*(aw-0.6)/8; for (let y=1.0+ah-aw/2; y>1.0+ah-aw/2-1.8-0.6*Math.sin(k); y-=0.18) B(g, sx, y, -2.85, 0xf2f6ff); }
+  });
+  // fan / tulip sculptures on top of the side arches
+  [-3.8,3.8].forEach(fx=>{ const pts=[]; for (let i=0;i<=16;i++){ const t=i/16; pts.push(new THREE.Vector2(0.15+1.6*Math.pow(t,2.2), t*2.4)); }
+    const m=new THREE.Mesh(new THREE.LatheGeometry(pts,24), mat('#ffffff',{side:THREE.DoubleSide,roughness:0.6,emissive:'#ffffff',emissiveIntensity:0.2})); m.position.set(fx,5.4,-3.1); m.scale.z=0.35; add(m,g);
+    for (let k=0;k<12;k++){ const a=k/11*Math.PI; const r=1.75; const p=new THREE.Mesh(new THREE.BoxGeometry(0.04,2.4,0.04),mat('#f0e6ee')); p.position.set(fx+r*0.5*Math.cos(a),6.6,-3.1-r*0.5*Math.sin(a)*-1); p.rotation.z=-Math.cos(a)*0.55; add(p,g); }
+    cluster(g, fx, 5.4, -3.0, 0.5, 60, [0xffffff,0xffc9d6,0xff7aa8]); });
+  curtain(11.5,5.2,'#f8d7e0',g,0,6.2,-3.35,0);
+  for (let k=0;k<5;k++){ const fx=-5+k*2.5; cyl(0.07,0.1,1.6,'#d4a24c',fx,1.0,2.9,g,8,{metalness:0.6,roughness:0.3}); cluster(g,fx,2.8,2.9,0.38,50,[0xffffff,0xffc9d6,0xff7aa8]); }
+  for (let i=0;i<140;i++) F(g,(rnd()-0.5)*3,1.03,-0.2+rnd()*3.2,pick([0xff7aa8,0xffffff,0xffc9d6]),0.05);
+  // couple sofa (ornate)
+  const s = grp(g, 0, 1.0, -1.3);
+  box(2.6,0.5,1.0,'#a8323e',0,0.0,0,s); box(2.8,1.3,0.25,'#d4a24c',0,0.2,-0.45,s,{metalness:0.6,roughness:0.35}); box(2.4,1.0,0.2,'#a8323e',0,0.45,-0.33,s);
+  box(0.25,0.8,1.0,'#d4a24c',-1.35,0,0,s,{metalness:0.6,roughness:0.35}); box(0.25,0.8,1.0,'#d4a24c',1.35,0,0,s,{metalness:0.6,roughness:0.35});
+  // floor floral clusters along the stage front & sides
+  for (let i=0;i<9;i++) cluster(g, -5.6+i*1.4, 1.15, 3.2, 0.35, 30, [0xffffff,0xffc9d6,0xff7aa8]);
+  cluster(g,-5.7,1.4,-2.7,0.7,90,[0xffffff,0xffc9d6,0xff7aa8]); cluster(g,5.7,1.4,-2.7,0.7,90,[0xffffff,0xffc9d6,0xff7aa8]);
+  // stage light stands
+  [-6.6,6.6].forEach(lx=>{ cyl(0.05,0.05,3.5,'#222',lx,0,2.8,g,6); box(0.4,0.3,0.3,'#111',lx,3.5,2.8,g); B(g,lx,3.65,2.6,0xfff6e0); });
+  spot(g, 0xffd6e0, 0, 6, 4, 22);
+  return g;
+}
+// Ramp with red carpet, flower-ball pillars, start arch
+function ramp(parent, x0, x1, z) {
+  const g = parent, len = Math.abs(x1-x0), cx=(x0+x1)/2;
+  box(len,0.45,3.0,'#ffffff',cx,0,z,g,{roughness:0.3}); box(len,0.02,2.0,'#c0392b',cx,0.45,z,g);
+  for (let x=Math.min(x0,x1)+1.5; x<Math.max(x0,x1); x+=4) [-1.9,1.9].forEach(dz=>{
+    cyl(0.1,0.15,2.2,'#d4a24c',x,0,z+dz,g,8,{metalness:0.5,roughness:0.4}); cluster(g,x,2.5,z+dz,0.45,45,[0xffffff,0xffc9d6,0xff7aa8]);
+    for (let k=0;k<8;k++) B(g, x+0.55*Math.cos(k), 2.5+0.25*Math.sin(k*2), z+dz+0.55*Math.sin(k), 0xfff0b0); });
+  // petals on the carpet
+  for (let i=0;i<220;i++) F(g, cx+(rnd()-0.5)*len, 0.48, z+(rnd()-0.5)*1.8, pick([0xff6b8a,0xffffff,0xc0142c]), 0.05);
+}
+// Mandap (reference): platform+steps, 4 pillars, cream & maroon drapes, floral crowns, hanging garlands
+function mandap(parent, x, z, ry) {
+  const g = grp(parent, x, 0, z, ry);
+  box(7.5,0.5,7.5,'#f6efe4',0,0,0,g); box(3,0.25,1,'#f6efe4',0,0,4.2,g); box(3,0.12,0.6,'#f6efe4',0,0,4.9,g);
+  flat(6.5,6.5,'#b02a3c',0,0,0.52,g);
+  // rangoli
+  for (let i=0;i<60;i++){ const a=i/60*Math.PI*2; F(g, 1.1*Math.cos(a), 0.54, 1.1*Math.sin(a), i%2?0xff8c1a:0xffd23f, 0.08); F(g, 0.6*Math.cos(a), 0.54, 0.6*Math.sin(a), 0xffffff, 0.06); }
+  const P=[[-3.2,-3.2],[3.2,-3.2],[-3.2,3.2],[3.2,3.2]];
+  P.forEach(([px,pz])=>{ cyl(0.2,0.24,5.2,'#fbf4e8',px,0.5,pz,g,14);
+    cluster(g,px,5.6,pz,0.75,110,[0xffffff,0xffc9d6,0xb0123a,0xff7aa8]); cluster(g,px,0.9,pz,0.6,70,[0xffffff,0xffc9d6,0xb0123a]);
+    floralLine(g,[px,1.2,pz],[px,5.2,pz],40,[0xffffff,0xb0123a],0.25,0.1); });
+  // top beams with flowers
+  [[P[0],P[1]],[P[2],P[3]],[P[0],P[2]],[P[1],P[3]]].forEach(([a,b])=>{ box(Math.abs(b[0]-a[0])||0.3,0.3,Math.abs(b[1]-a[1])||0.3,'#fbf4e8',(a[0]+b[0])/2,5.6,(a[1]+b[1])/2,g);
+    floralLine(g,[a[0],5.85,a[1]],[b[0],5.85,b[1]],150,[0xffffff,0xffc9d6,0xb0123a,0xff7aa8],0.35,0.15); });
+  // drapes: cream + maroon tied back at pillars (front and sides)
+  [[0,3.25,0],[0,-3.25,0],[-3.25,0,Math.PI/2],[3.25,0,Math.PI/2]].forEach(([dx,dz,r])=>{
+    [-1,1].forEach(sd=>{ const off = sd*2.2; const p = r? [dx, dz+off] : [dx+off, dz];
+      curtain(1.3,5,'#f6e8d8',g,p[0],5.5,p[1],r,{}).scale.x = 1; curtain(0.8,5,'#7d1a2a',g,p[0]+(r?0:sd*0.55),5.5,p[1]+(r?sd*0.55:0),r,{}); }); });
+  // hanging garlands inside top
+  for (let k=0;k<10;k++){ hangingStrand(g, -2.7+k*0.6, 5.4, -3.0, 1.3+0.4*Math.sin(k), [0xffffff,0xff8c1a], 0.13, 0.08); hangingStrand(g, -2.7+k*0.6, 5.4, 3.0, 1.0, [0xffffff,0xff8c1a], 0.13, 0.08); }
+  garlandSag(g,[-3.2,5.4,3.25],[3.2,5.4,3.25],0.9,30,[0xffffff,0xff8c1a,0xffd23f],0.11);
+  for (let k=0;k<26;k++){ hangingStrand(g,-3.0+k*0.24,5.45,3.3,0.55+0.25*Math.sin(k*0.9),[0xffffff,0xffc9d6],0.1,0.055); hangingStrand(g,-3.0+k*0.24,5.45,-3.3,0.6,[0xffffff,0xffc9d6],0.1,0.055); }
+  for (let k=0;k<12;k++) hangingStrand(g,-1.1+k*0.2,5.5,0,1.6+0.5*Math.sin(k*0.6),[0xffffff,0xff8c1a,0xffd23f],0.12,0.06);
+  [[-3.25,3.25],[3.25,3.25],[-3.25,-3.25],[3.25,-3.25]].forEach(([px,pz])=>cluster(g,px*0.85,2.4,pz,0.35,40,[0xffffff,0xb0123a,0xffc9d6]));
+  [[-1.8,5.3],[1.8,5.3]].forEach(([lx,lz])=>{ lantern(g,lx,lz,0,2.0); cluster(g,lx,0.25,lz+0.4,0.35,40,[0xffffff,0xffc9d6]); });
+  // havan kund, chairs
+  box(0.8,0.35,0.8,'#8a5a2b',0,0.52,0,g); const fire = new THREE.Mesh(new THREE.ConeGeometry(0.25,0.7,8), new THREE.MeshBasicMaterial({color:0xffa030})); fire.position.set(0,1.2,0); g.add(fire); g.userData.fire = fire;
+  [[-1.3,-1.6],[1.3,-1.6]].forEach(([cx,cz])=>{ const s=grp(g,cx,0.52,cz); box(0.9,0.45,0.8,'#b5862f',0,0,0,s,{metalness:0.6,roughness:0.35}); box(1,1.2,0.15,'#d4a24c',0,0.3,-0.4,s,{metalness:0.6,roughness:0.35}); box(0.8,0.1,0.7,'#b02a3c',0,0.45,0,s); });
+  // lanterns & flowers at stage edge
+  [[-3.6,3.9],[3.6,3.9],[-2.2,4.6],[2.2,4.6]].forEach(([lx,lz])=>{ lantern(g,lx,lz,0,1.4); cluster(g,lx+0.4,0.4,lz,0.4,35,[0xffffff,0xffc9d6,0xff7aa8]); });
+  spot(g, 0xffc68a, 0, 7, 3, 20);
+  return g;
+}
+// Haldi set (reference): yellow canopy + poles, yellow arch backdrop, marigold, lanterns, orange carpet
+function haldiSet(parent, x, z, ry) {
+  const g = grp(parent, x, 0, z, ry);
+  const carpet = canvasTex((c,w,h)=>{ c.fillStyle='#e8541c'; c.fillRect(0,0,w,h); c.fillStyle='#ffb020';
+    for (let i=0;i<16;i++) for (let j=0;j<16;j++){ c.beginPath(); c.arc(i*32+16,j*32+16,9,0,Math.PI*2); c.fill(); } }, 512, 512);
+  carpet.wrapS=carpet.wrapT=THREE.RepeatWrapping; carpet.repeat.set(3,3);
+  flat(12,10,new THREE.MeshStandardMaterial({map:carpet,roughness:1}),0,2,0.08,g);
+  box(8,0.6,4.5,'#ffd23f',0,0,-1.5,g);
+  flat(7.6,4.1,new THREE.MeshStandardMaterial({map:carpet,roughness:1}),0,-1.5,0.62,g);
+  // backdrop: three yellow arch panels, centre green leaf wall
+  archPanel(2.6,3.6,'#ffcf2e',g,-2.6,0.6,-3.6,0,0.2); archPanel(3.2,4.4,'#ffd84a',g,0,0.6,-3.7,0,0.2); archPanel(2.6,3.6,'#ffcf2e',g,2.6,0.6,-3.6,0,0.2);
+  archPanel(2.2,3.6,'#2f7d32',g,0,0.6,-3.55,0,0.1);
+  [[-2.6,1.3,3.6],[0,1.6,4.4],[2.6,1.3,3.6]].forEach(([ax,r,h])=>floralArc(g,ax,0.6+h-r,-3.4,r,110,HALDI.concat([0x2e7d32]),0.18,0.14,0,Math.PI));
+  for (let i=0;i<60;i++){ const t=i/59; F(g,-4+8*t,0.62,0.78,i%2?0xff8c1a:0xffd23f,0.09); }
+  for (let i=0;i<34;i++){ const t=i/33; F(g,-4.02,0.62,-3.7+4.5*t,i%2?0xff8c1a:0xffd23f,0.09); F(g,4.02,0.62,-3.7+4.5*t,i%2?0xff8c1a:0xffd23f,0.09); }
+  for (let k=0;k<8;k++){ hangingStrand(g,-4.1+k*0.12,4.0,-3.4,3.3,MARI,0.12,0.075); hangingStrand(g,4.1-k*0.12,4.0,-3.4,3.3,MARI,0.12,0.075); }
+  [-3.5,3.5].forEach(sx=>{ cyl(0.05,0.07,1.2,'#d4a24c',sx,0.6,0.3,g,10,{metalness:0.7,roughness:0.3}); B(g,sx,1.85,0.3,0xffa040); });
+  for (let i=0;i<12;i++) F(g,-1.2+i*0.22,0.64,-0.4,i%2?0xffd23f:0xff8c1a,0.12);
+  // low seats for couple
+  [-0.8,0.8].forEach(sx=>{ box(1.0,0.3,0.8,'#ffffff',sx,0.6,-1.5,g); sphere(0.18,'#ffd23f',sx,1.05,-1.8,g); });
+  urli(g,0,0.5,0.6);
+  // canopy: 4 poles + yellow cloth sagging + guy ropes
+  const poles=[[-6,-4.5],[6,-4.5],[-6,4.5],[6,4.5]];
+  poles.forEach(([px,pz])=>cyl(0.09,0.09,5.2,'#ffd23f',px,0,pz,g,8));
+  const cg = new THREE.PlaneGeometry(12,9,16,12); const cp=cg.attributes.position;
+  for (let i=0;i<cp.count;i++){ const u=cp.getX(i)/6, v=cp.getY(i)/4.5; cp.setZ(i, -0.6*(1-u*u)*(1-v*v) ); }
+  cg.computeVertexNormals(); const cloth=new THREE.Mesh(cg, mat('#ffd23f',{side:THREE.DoubleSide,roughness:1})); cloth.rotation.x=-Math.PI/2; cloth.position.set(0,5.2,0); add(cloth,g);
+  // scalloped fabric valance along canopy edges
+  for (let k=0;k<24;k++){ const v=new THREE.Mesh(new THREE.CircleGeometry(0.26,12,Math.PI,Math.PI), mat(k%2?'#ffb300':'#ffd23f',{side:THREE.DoubleSide})); v.position.set(-5.75+k*0.5,5.15,4.52); g.add(v); }
+  poles.forEach(([px,pz])=>{ const l=new THREE.Mesh(new THREE.CylinderGeometry(0.02,0.02,4.2,4),mat('#d9b030')); l.position.set(px*1.18,2.6,pz*1.2); l.lookAt(W(g,px,5.2,pz)); l.rotateX(Math.PI/2); g.add(l); });
+  // hanging lanterns (yellow / red)
+  for (let i=0;i<10;i++){ const lx=-4.5+(i%5)*2.25, lz=-2.5+Math.floor(i/5)*3; box(0.02,0.8,0.02,'#666',lx,4.3,lz,g); cyl(0.22,0.18,0.45,i%2?'#d7263d':'#ffcf2e',lx,3.85,lz,g,10); B(g,lx,3.95,lz,0xffc070); }
+  // marigold strings along canopy edge
+  for (let k=0;k<24;k++) hangingStrand(g, -5.8+k*0.5, 5.0, 4.5, 0.9, MARI, 0.13, 0.08);
+  // potted palms + gaddas
+  [[-4.5,-3.5],[4.5,-3.5]].forEach(([px,pz])=>{ cyl(0.35,0.25,0.6,'#d9c9a6',px,0,pz,g,12); cluster(g,px,1.3,pz,0.6,40,GREEN,0.2,false); });
+  for (let i=-2;i<=2;i++) { box(1.4,0.25,1.0,'#ffcf2e',i*2.1,0.08,4.2,g); sphere(0.2,'#ff8c1a',i*2.1-0.5,0.5,4.6,g); }
+  spot(g, 0xffd27a, 0, 4.5, 1, 16);
+  return g;
+}
+// Mehendi set (reference): big floral ring with hanging strands + red sofa
+function mehendiSet(parent, x, y, z, ry) {
+  const g = grp(parent, x, y, z, ry);
+  const R = 2.3;
+  const ring = new THREE.Mesh(new THREE.TorusGeometry(R,0.12,8,48), mat('#3b6e2f')); ring.position.set(0,R+0.25,0); add(ring,g);
+  floralArc(g,0,R+0.25,0,R,520,RING,0.32,0.15,0,Math.PI*2);
+  for (let k=0;k<12;k++){ const sx=-1.6+k*0.29; const top = R+0.25+Math.sqrt(Math.max(0,R*R-sx*sx))-0.2; hangingStrand(g, sx, top, -0.1, 1.2+0.6*Math.abs(Math.sin(k*1.7)), [0xd7263d,0xff8c1a,0xffd23f,0xffffff], 0.13, 0.075); }
+  flat(5,3.5,'#d8c3a5',0,1.5,0.02,g);
+  const s=grp(g,0,0,0.7); box(2.2,0.45,0.9,'#b3122e',0,0,0,s); box(2.3,0.9,0.25,'#b3122e',0,0.3,-0.4,s); box(0.25,0.7,0.9,'#b3122e',-1.15,0,0,s); box(0.25,0.7,0.9,'#b3122e',1.15,0,0,s);
+  sphere(0.18,'#ffd23f',-0.7,0.65,-0.1,s); sphere(0.18,'#ff6b8a',0.7,0.65,-0.1,s);
+  // low baithak cushions for artists
+  [-1.3,0,1.3].forEach(cx=>{ box(0.9,0.2,0.7,'#2e8b57',cx,0,2.0,g); });
+  cluster(g,-2.4,0.4,0.2,0.5,50,RING); cluster(g,2.4,0.4,0.2,0.5,50,RING);
+  [[-1.8,1.4,'#ff8c1a'],[1.8,1.4,'#e84393'],[-0.6,2.9,'#ffd23f'],[0.6,2.9,'#00b894']].forEach(([px,pz,c])=>cyl(0.3,0.32,0.38,c,px,0,pz,g,16));
+  const k=grp(g,1.9,0,0.2); cyl(0.2,0.28,0.4,'#d4a24c',0,0,0,k,16,{metalness:0.7,roughness:0.3}); cluster(k,0,0.55,0,0.2,20,GREEN,0.15,false); sphere(0.14,'#8b5a2b',0,0.72,0,k);
+  [[-2.2,1.0],[2.4,1.2]].forEach(([bx,bz])=>{ cyl(0.25,0.18,0.25,'#c9a06a',bx,0,bz,g,12); cluster(g,bx,0.35,bz,0.22,25,RING,0.12,false); });
+  return g;
+}
+// Sangeet stage (reference): red low stage, cream fairy-light centre + magenta side drapes, neon, gold lanterns
+function sangeetStage(parent, x, y, z, ry) {
+  const g = grp(parent, x, y, z, ry);
+  box(9,0.5,4,'#a3122a',0,0,0,g); box(9.4,0.02,4.4,'#c41e3a',0,0,0.1,g);
+  flat(5,2.4,'#d9a05b',0,0.2,0.52,g);
+  // backdrop panels
+  curtain(3.0,4.2,'#d1104a',g,-3.0,4.4,-1.9,0); curtain(3.0,4.2,'#d1104a',g,3.0,4.4,-1.9,0);
+  curtain(3.0,4.2,'#fbe9c8',g,0,4.4,-1.95,0);
+  for (let i=0;i<14;i++) for (let j=0;j<10;j++) B(g, -1.4+i*0.215, 0.5+j*0.39, -1.85, 0xfff2c0);
+  for (let i=0;i<10;i++) for (let j=0;j<10;j++) { B(g, -4.4+i*0.29, 0.5+j*0.39, -1.8, 0xffe3a0); B(g, 1.6+i*0.29, 0.5+j*0.39, -1.8, 0xffe3a0); }
+  const neon = board([{t:'Sangeet',s:170,f:'Great Vibes',c:'#ffffff',glow:'#ffd27a'},{t:'Night ♡',s:150,f:'Great Vibes',c:'#ffffff',glow:'#ffd27a'}],2.3,1.4,g,0.2,3.2,-1.8,0,{transparent:true,h:620});
+  neon.material = new THREE.MeshBasicMaterial({ map:neon.material.map, transparent:true, toneMapped:false }); neon.userData.neon = true; neonSigns.push(neon);
+  // gold lanterns hanging
+  [-3.6,-2.2,2.2,3.6].forEach((lx,i)=>{ const hy = 3.4 - (i%2)*0.6; box(0.01,4.4-hy,0.01,'#c9a24a',lx,hy,-1.5,g);
+    const l=new THREE.Mesh(new THREE.OctahedronGeometry(0.22), mat('#d4a24c',{metalness:0.7,roughness:0.3})); l.position.set(lx,hy-0.1,-1.5); l.scale.y=1.5; add(l,g); B(g,lx,hy-0.1,-1.45,0xffc070); });
+  // floral corners
+  cluster(g,-4.5,4.0,-1.6,0.7,120,[0xd1104a,0xff8c1a,0xffffff,0xffd23f]); cluster(g,4.5,4.0,-1.6,0.7,120,[0xd1104a,0xff8c1a,0xffffff,0xffd23f]);
+  floralLine(g,[-4.6,0.5,-1.6],[-4.6,3.6,-1.6],50,[0xd1104a,0xff8c1a,0xffffff],0.3,0.13); floralLine(g,[4.6,0.5,-1.6],[4.6,3.6,-1.6],50,[0xd1104a,0xff8c1a,0xffffff],0.3,0.13);
+  // cushions along back
+  for (let i=0;i<8;i++) box(0.6,0.5,0.25,['#c41e3a','#ff8c1a','#ffd23f','#d1104a'][i%4],-2.6+i*0.75,0.5,-1.35,g);
+  // gold lantern stacks on sides
+  [-5.3,5.3].forEach(sx=>{ for (let k=0;k<5;k++){ const lx=sx+(rnd()-0.5)*0.8, lz=(rnd()-0.5)*2; const h=0.4+rnd()*0.5; box(0.35,h,0.35,'#d4a24c',lx,0,lz,g,{metalness:0.6,roughness:0.35}); B(g,lx,h*0.5,lz+0.18,0xffb347); } });
+  // purple uplights
+  [-5.8,5.8].forEach(sx=>{ cyl(0.15,0.2,0.3,'#222',sx,0,-1.6,g,10); B(g,sx,0.35,-1.6,0xb05cff); });
+  [-6.3,6.3].forEach(tx=>{ cyl(0.08,0.12,2.2,'#4a3550',tx,0,-1.2,g,6); for (let k=0;k<70;k++){ const u=rnd()*2-1,a=rnd()*Math.PI*2,kk=Math.sqrt(1-u*u); F(g,tx+0.8*kk*Math.cos(a),2.8+0.7*u,-1.2+0.8*kk*Math.sin(a),pick([0x9b59ff,0xb07cff,0x7b3fd0]),0.13); } });
+  for (let i=0;i<40;i++){ const t=i/39; F(g,-4.4+8.8*t,0.52,2.02,i%2?0xffd23f:0xd1104a,0.08); }
+  spot(g, 0xff9ce0, 0, 3.5, 2, 16); spot(g, 0xb05cff, -5.5, 1, -1, 8); spot(g, 0xb05cff, 5.5, 1, -1, 8);
+  return g;
+}
+const neonSigns = [];
+// Photo booth 1 (wooden frame, floral top, ribbon curtain, props trunk)
+function photoBooth1(parent, x, z, ry) {
+  const g = grp(parent, x, 0, z, ry);
+  flat(3.4,2.4,'#e8dcc4',0,0.6,0.08,g);
+  [[-1.3],[1.3]].forEach(([px])=>box(0.15,2.9,0.15,'#9b6b3d',px,0,0,g));
+  box(2.8,0.15,0.15,'#9b6b3d',0,2.9,0,g); box(2.8,0.12,0.12,'#9b6b3d',0,0.55,0,g);
+  board([{t:'PHOTO BOOTH',s:120,b:1,c:'#fff4dc'}],1.4,0.3,g,0,2.72,0.09,0,{bg:'#8a5a2b',border:null,h:220});
+  const RC=[0xffc0d0,0xffffff,0xff7aa8,0xc8e6c9,0xfff0b3];
+  for (let i=0;i<26;i++){ const rx=-1.2+i*0.096; const r=new THREE.Mesh(new THREE.PlaneGeometry(0.07,1.6+rnd()*0.4), new THREE.MeshStandardMaterial({color:RC[i%RC.length],side:THREE.DoubleSide})); r.position.set(rx,1.75-0.1*rnd(),-0.05); add(r,g,false); }
+  floralLine(g,[-1.35,2.95,0.05],[0.6,2.95,0.05],140,[0xff7aa8,0xffffff,0xffd23f,0xb39ddb,0xff8c1a],0.3,0.14);
+  cluster(g,-1.35,2.6,0.05,0.45,70,[0xff7aa8,0xffffff,0xffd23f,0xb39ddb]); floralLine(g,[-1.35,0.6,0.1],[1.35,0.6,0.1],80,[0xff7aa8,0xffffff,0xffd23f],0.18,0.12);
+  board([{t:'Witnessing Avinash & Anjali’s',s:48,c:'#7a1f2b'},{t:'beginning of forever!',s:76,f:'Great Vibes',c:'#c2557a'}],1.6,0.55,g,1.9,1.5,0.4,-0.4,{h:340});
+  board([{t:'Avinash ❤ Anjali',s:90,f:'Great Vibes',c:'#7a1f2b'}],2.3,2.1,g,0,0.65,-0.12,0,{bg:'#fdf3ec',border:'#d4a24c',h:935,couple:0.75,floral:true});
+  lightString(g,[-1.3,2.95,0.1],[1.3,2.95,0.1],0.35,24,0xfff0b0); lightString(g,[-1.3,2.6,0.1],[1.3,2.6,0.1],0.3,22,0xfff0b0);
+  board([{t:'SMILE',s:150,b:1,c:'#7a1f2b'}],0.45,0.2,g,-0.6,1.75,0.12,0,{bg:'#ffffff',border:'#7a1f2b',h:450});
+  box(0.06,1.25,0.06,'#9b6b3d',1.9,0,0.38,g);
+  // props table + trunk
+  box(0.9,0.75,0.6,'#a87a4a',-2.1,0,0.6,g); box(0.7,0.4,0.45,'#7a4a2b',-2.1,0.75,0.6,g);
+  ['Team Bride','Team Groom'].forEach((t,i)=>{ const s=board([{t,s:90,b:1,c:'#fff'}],0.42,0.2,g,-2.3+i*0.42,1.45,0.62,0,{bg:i?'#2f5d8a':'#c2557a',border:null,h:480}); box(0.02,0.35,0.02,'#333',-2.3+i*0.42,1.1,0.6,g); });
+  return g;
+}
+// Photo booth 2 (green arch wall, teal + pink drapes, neon, PHOTO BOOTH sign, pouf, basket)
+function photoBooth2(parent, x, z, ry) {
+  const g = grp(parent, x, 0, z, ry);
+  flat(3.6,2.6,'#d8c3a0',0,0.9,0.08,g);
+  archPanel(3,3.6,'#2f6b2f',g,0,0,0,0,0.3);
+  for (let i=0;i<90;i++){ const a=rnd(); F(g,(rnd()-0.5)*2.8,0.2+rnd()*3.3*(1-Math.abs(a-0.5)*0.3),0.18,pick(GREEN),0.18); }
+  curtain(0.9,3.4,'#3fb8b0',g,-1.1,3.5,0.25,0.15); curtain(0.8,3.2,'#f5b5c8',g,1.1,3.4,0.25,-0.15);
+  const neon = board([{t:'Good Vibes &',s:110,f:'Great Vibes',c:'#ffffff',glow:'#ff9ce0'},{t:'Wedding Bells',s:110,f:'Great Vibes',c:'#ffffff',glow:'#ff9ce0'}],1.6,0.8,g,0,2.3,0.2,0,{transparent:true,h:512});
+  neon.material = new THREE.MeshBasicMaterial({ map:neon.material.map, transparent:true, toneMapped:false }); neonSigns.push(neon);
+  floralLine(g,[1.4,0.2,0.3],[1.2,3.5,0.3],160,[0xff4f8b,0xff9fb8,0xffffff,0xe84d7a],0.35,0.14);
+  cluster(g,-1.3,3.4,0.3,0.5,60,[0xff4f8b,0xff9fb8,0xffffff]);
+  // tombstone sign
+  archPanel(0.8,1.6,'#fbf7f2',g,-1.9,0,0.9,0.3,0.08);
+  board([{t:'PHOTO',s:120,c:'#8a6a5a'},{t:'BOOTH',s:120,c:'#8a6a5a'},{t:'Avinash & Anjali',s:70,f:'Great Vibes',c:'#c2557a'}],0.6,0.6,g,-1.88,1.05,0.95,0.3,{bg:'#fbf7f2',border:null,h:1024});
+  cyl(0.35,0.4,0.45,'#ffffff',0.2,0,1.0,g,20); cyl(0.3,0.3,0.7,'#ffffff',1.6,0,0.9,g,20); cyl(0.25,0.2,0.4,'#c9a06a',-1.1,0,1.4,g,14);
+  sphere(0.18,'#3fb8b0',0.2,0.6,1.0,g); cluster(g,1.6,0.85,0.9,0.18,20,[0xff4f8b,0xffffff],0.12,false);
+  ['Team Bride','Team Groom'].forEach((t,i)=>{ board([{t,s:90,b:1,c:'#fff'}],0.42,0.2,g,-1.25+i*0.3,0.75,1.42,0.3,{bg:i?'#2f5d8a':'#c2557a',border:null,h:480}); });
+  return g;
+}
+// Snack cart (pastel scalloped canopy, big wheels)
+function snackCart(parent, x, z, ry, color, label) {
+  const g = grp(parent, x, 0, z, ry);
+  box(1.8,0.9,0.9,'#ffffff',0,0.25,0,g); box(1.9,0.06,1.0,'#ffffff',0,1.15,0,g);
+  board([{t:label,s:110,f:'Great Vibes',c:'#7a5a3a'}],1.4,0.35,g,0,0.75,0.46,0,{bg:color,border:null,h:256});
+  [[-0.85,0.45],[0.85,0.45],[-0.85,-0.45],[0.85,-0.45]].forEach(([px,pz])=>cyl(0.04,0.04,1.3,'#ffffff',px,1.15,pz,g,6));
+  const roof=new THREE.Mesh(new THREE.ConeGeometry(1.4,0.6,4,1), mat(color)); roof.rotation.y=Math.PI/4; roof.scale.set(1,1,0.6); roof.position.set(0,2.75,0); add(roof,g);
+  for (let i=0;i<9;i++){ const s=new THREE.Mesh(new THREE.CircleGeometry(0.11,12,0,Math.PI), mat(color,{side:THREE.DoubleSide})); s.rotation.z=Math.PI; s.position.set(-0.88+i*0.22,2.45,0.52); g.add(s); }
+  [-1,1].forEach(sd=>{ const w=new THREE.Mesh(new THREE.TorusGeometry(0.42,0.04,6,20), mat('#ffffff')); w.position.set(sd*0.55,0.42,0.5); add(w,g);
+    for (let k=0;k<6;k++){ const sp=new THREE.Mesh(new THREE.BoxGeometry(0.03,0.82,0.03),mat('#ffffff')); sp.position.copy(w.position); sp.rotation.z=k*Math.PI/6; g.add(sp); } });
+  for (let k=0;k<3;k++) cyl(0.12,0.12,0.35,['#ffd6a0','#ff9fb8','#c8e6a0'][k],-0.5+k*0.5,1.2,0,g,12,{transparent:true,opacity:0.8});
+  cluster(g,0.75,1.35,0.3,0.15,12,[0xff9fb8,0xffffff]);
+  return g;
+}
+// Coffee & chai stall (white scalloped canopy, garland, skirted table)
+function coffeeStall(parent, x, z, ry) {
+  const g = grp(parent, x, 0, z, ry);
+  box(2.8,0.85,0.9,'#ffffff',0,0,0,g); curtain(2.9,0.8,'#fbf7ef',g,0,0.82,0.47,0); box(3.0,0.06,1.0,'#c9a06a',0,0.85,0,g);
+  [[-1.4],[1.4]].forEach(([px])=>{ box(0.1,2.6,0.1,'#c9a06a',px,0,0.5,g); box(0.1,2.6,0.1,'#c9a06a',px,0,-0.5,g); });
+  box(3.1,0.08,1.4,'#ffffff',0,2.6,0,g);
+  for (let i=0;i<13;i++){ const s=new THREE.Mesh(new THREE.CircleGeometry(0.12,12,0,Math.PI), mat('#ffffff',{side:THREE.DoubleSide})); s.rotation.z=Math.PI; s.position.set(-1.45+i*0.24,2.6,0.71); g.add(s); }
+  board([{t:'Chai & Coffee',s:120,f:'Great Vibes',c:'#6b4a2b'}],1.8,0.38,g,0,2.3,0.55,0,{bg:'#fbf3e6',h:220});
+  floralLine(g,[-1.5,2.65,0.72],[1.5,2.65,0.72],120,[0xffffff,0xfff4e0,0xffd6e0],0.14,0.1);
+  box(0.35,0.45,0.35,'#888',-0.8,0.9,0,g,{metalness:0.8,roughness:0.3}); box(0.7,0.35,0.4,'#444',0.6,0.9,0,g);
+  for (let k=0;k<5;k++) cyl(0.06,0.05,0.1,'#ffffff',-0.2+k*0.15,0.9,0.25,g,8);
+  cluster(g,-1.7,0.4,0.6,0.45,50,[0xffffff,0xfff4e0,0xffd6e0]); cluster(g,1.7,0.4,0.6,0.45,50,[0xffffff,0xfff4e0,0xffd6e0]);
+  for (let i=0;i<12;i++) B(g,-1.4+i*0.25,2.45,0.75,0xfff0b0);
+  return g;
+}
+// Charity booth (designed to match the booths' style)
+function charityBooth(parent, x, z, ry) {
+  const g = grp(parent, x, 0, z, ry);
+  flat(3.4,2.4,'#e8dcc4',0,0.6,0.08,g);
+  archPanel(2.6,3.4,'#1f5e5b',g,0,0,0,0,0.25);
+  board([{t:'Love Multiplies',s:100,f:'Great Vibes',c:'#ffde8a'},{t:'When Shared',s:100,f:'Great Vibes',c:'#ffde8a'},{t:'Instead of boxed gifts, bless',s:40,c:'#fff'},{t:'Avinash & Anjali by donating',s:40,c:'#fff'},{t:'in their name to support',s:40,c:'#fff'},{t:'children with disabilities 💛',s:40,c:'#fff'}],2.0,1.9,g,0,1.75,0.14,0,{bg:'#1f5e5b',border:null,h:970});
+  floralArc(g,0,2.1,0.15,1.3,140,[0xffffff,0xffd23f,0xff9fb8],0.18,0.13,0,Math.PI);
+  box(1.2,0.8,0.6,'#fbf7ef',0,0,0.9,g);
+  box(0.45,0.4,0.35,'#8a5a2b',-0.25,0.8,0.9,g); board([{t:'❤',s:300,c:'#c0392b'}],0.3,0.3,g,-0.25,1.0,1.08,0,{bg:'#8a5a2b',border:null});
+  box(0.3,0.42,0.04,'#ffffff',0.3,0.8,0.95,g); board([{t:'▣ QR',s:200,b:1,c:'#111'}],0.26,0.26,g,0.3,1.03,0.975,0,{bg:'#fff',border:null});
+  cluster(g,-1.4,0.4,0.4,0.45,50,[0xffffff,0xffd23f,0xff9fb8]); cluster(g,1.4,0.4,0.4,0.45,50,[0xffffff,0xffd23f,0xff9fb8]);
+  return g;
+}
+// Restaurant buffet (white tiers, pink roses)
+function buffet(parent, x, y, z, ry, len=5) {
+  const g = grp(parent, x, y, z, ry);
+  box(len,0.85,1.0,'#ffffff',0,0,0,g); curtain(len+0.1,0.8,'#ffffff',g,0,0.83,0.52,0);
+  for (let i=0;i<Math.floor(len/1.1);i++){ const bx=-len/2+0.6+i*1.1; const h=0.15+(i%3)*0.18;
+    box(0.5,h,0.5,'#ffffff',bx,0.85,-0.15,g); cyl(0.22,0.22,0.04,'#ffffff',bx,0.85+h,-0.15,g,16);
+    for (let k=0;k<4;k++) F(g,bx+(rnd()-0.5)*0.3,0.9+h,-0.15+(rnd()-0.5)*0.3,pick([0xe0a060,0xf0d0a0,0xc06040,0x8bc34a]),0.07);
+    cyl(0.16,0.16,0.03,'#ffffff',bx,0.86,0.3,g,16); }
+  [-len/2+0.3, len/2-0.3].forEach(vx=>{ cyl(0.12,0.08,0.6,'#ffffff',vx,0.85,-0.3,g,12); cluster(g,vx,1.75,-0.3,0.4,70,[0xffc9d6,0xff9fb8,0xffffff,0xf7d9a8]); });
+  cluster(g,0,1.3,-0.35,0.3,35,[0xffc9d6,0xffffff]);
+  return g;
+}
+function roundTable(parent, x, y, z, chairColor='#f4e6c8', cloth='#fffaf0') {
+  cyl(0.9,0.9,0.75,cloth,x,y,z,parent,20);
+  cluster(parent,x,y+0.95,z,0.18,12,[0xff9fb8,0xffffff]);
+  for (let k=0;k<6;k++){ const a=k/6*Math.PI*2; box(0.42,0.85,0.42,chairColor,x+1.35*Math.cos(a),y,z+1.35*Math.sin(a),parent); }
+}
+// Vintage car (reference): white convertible with red roses
+function vintageCar(parent, x, z, ry) {
+  const g = grp(parent, x, 0, z, ry);
+  const wm = mat('#f7f4ee',{roughness:0.35,metalness:0.1});
+  box(4.6,0.6,1.7,wm,0,0.45,0,g); box(1.7,0.5,1.55,wm,1.3,1.05,0,g);            // body + hood
+  box(1.8,0.45,1.65,wm,-1.0,1.05,0,g); box(0.8,0.6,1.5,'#b3122e',-0.9,1.3,0,g); // rear + red seats
+  box(0.1,0.9,0.8,'#c0c6cc',2.25,0.7,0,g,{metalness:0.9,roughness:0.2});      // grille
+  box(0.05,0.4,1.4,'#9fc2d6',0.35,1.5,0,g,{transparent:true,opacity:0.5});      // windscreen
+  [[1.5,0.95],[1.5,-0.95],[-1.5,0.95],[-1.5,-0.95]].forEach(([wx,wz])=>{ const w=new THREE.Mesh(new THREE.CylinderGeometry(0.45,0.45,0.28,20),mat('#1a1a1a')); w.rotation.x=Math.PI/2; w.position.set(wx,0.45,wz); add(w,g);
+    const fe=new THREE.Mesh(new THREE.SphereGeometry(0.55,16,8,0,Math.PI*2,0,Math.PI/2), wm); fe.scale.set(1.3,0.8,0.5); fe.position.set(wx,0.65,wz); add(fe,g); });
+  [[2.3,0.6],[2.3,-0.6]].forEach(([hx,hz])=>sphere(0.14,'#fff6d0',hx,1.0,hz,g,{emissive:'#fff2c0',emissiveIntensity:0.5}));
+  cluster(g,1.3,1.4,0,0.4,90,[0xc0142c,0xd7263d,0x2e7d32]); cluster(g,2.3,0.9,0.4,0.25,40,[0xc0142c,0xd7263d]);
+  garlandSag(g,[2.3,1.3,-0.8],[2.3,1.3,0.8],0.3,14,[0xc0142c,0xffffff],0.09);
+  return g;
+}
+function djTruck(parent, x, z, ry) {
+  const t = grp(parent, x, 0, z, ry);
+  box(6,2.4,2.4,'#24243e',0,0.6,0,t); box(1.8,1.9,2.3,'#c0392b',3.9,0.6,0,t);
+  box(1,1.5,0.8,'#111',-2.2,3.0,0.5,t); box(1,1.5,0.8,'#111',1.6,3.0,0.5,t); box(2.4,0.7,1,'#333',-0.3,3.0,0,t);
+  [[-2,1.2],[2,1.2],[-2,-1.2],[2,-1.2],[3.9,1.2],[3.9,-1.2]].forEach(([wx,wz])=>{ const w=new THREE.Mesh(new THREE.CylinderGeometry(0.5,0.5,0.35,16),mat('#1a1a1a')); w.rotation.x=Math.PI/2; w.position.set(wx,0.5,wz); add(w,t); });
+  board([{t:'Avinash ki Baraat 🎶',s:100,b:1,c:'#ffde8a'}],5,0.9,t,0,1.9,1.22,0,{bg:'#24243e',border:'#ff3399',h:200});
+  for (let i=0;i<40;i++) B(t,-3+6*i/39,3.05,1.25,[0xff3366,0x33ccff,0xffee33,0x66ff66][i%4]);
+}
+// Palm-trunk light wrap & lanterns along paths are created with the palm instancing below.
+
+// ======================= PLACE DECOR =======================
+function decoratedGate(g, gx, gz) {
+  const gg = grp(g, gx, 0, gz, Math.PI/2);
+  box(1.6,7,1.6,'#efe2c4',-6,0,0,gg); box(1.6,7,1.6,'#efe2c4',6,0,0,gg); box(13.6,1.4,1.8,'#efe2c4',0,7,0,gg);
+  sphere(0.6,'#d4a24c',-6,7.6,0,gg,{metalness:0.7,roughness:0.3}); sphere(0.6,'#d4a24c',6,7.6,0,gg,{metalness:0.7,roughness:0.3});
+  floralArc(gg,0,2.4,-1.1,4.9,420,MARI.concat([0xd6336c,0xffffff]),0.35,0.17,0,Math.PI);
+  floralArc(gg,0,2.4,1.1,4.9,420,MARI.concat([0xd6336c,0xffffff]),0.35,0.17,0,Math.PI);
+  // Ganesh ji medallion at the front (road side)
+  const disc = new THREE.Mesh(new THREE.CircleGeometry(1.2,40), new THREE.MeshBasicMaterial({ map:textTex([{t:'श्री गणेश',s:110,c:'#ffde8a',b:1},{t:'ॐ',s:230,c:'#ffde8a'}],{w:512,h:512,bg:'#b5401f',border:'#ffd23f'}) }));
+  disc.position.set(0,7.7,0.95); gg.add(disc);
+  floralArc(gg,0,7.7,1.0,1.3,90,[0xffd23f,0xff8c1a],0.12,0.12,0,Math.PI*2);
+  board([{t:'Welcome · Anjali ❤ Avinash',s:80,b:1,c:'#7a1f2b'}],8,0.9,gg,0,7.0,-0.95,Math.PI,{bg:'#fff4e8'});
+  garlandSag(gg,[-6.6,7,0.95],[6.6,7,0.95],1.0,40,MARI,0.13);
+  for (let k=0;k<14;k++) hangingStrand(gg,-5.2+k*0.8,6.9,0.95,0.9+0.3*Math.sin(k),MARI,0.13,0.08);
+  for (let i=0;i<60;i++) B(gg,-6.8+13.6*i/59,8.45,0.95,0xffd27a);
+}
+// ---- GATE 1 (south, by the gatehouse): simple marigold pillars & garland ----
+{
+  const g = zoneGroups.gate; const gx = roadX(GATE1Z) - 6.4, gz = GATE1Z;
+  [-4.5,4.5].forEach(dz=>{ box(1.2,4.5,1.2,'#efe2c4',gx,0,gz+dz,g); cluster(g,gx,4.8,gz+dz,0.6,60,MARI); });
+  garlandSag(g,[gx,4.4,gz-4.5],[gx,4.4,gz+4.5],0.9,34,MARI,0.13);
+  for (let k=0;k<10;k++) hangingStrand(g, gx+0.65, 4.2, gz-3.6+k*0.8, 0.8, MARI, 0.13, 0.08);
+  board([{t:'Gate 1 · Hotel',s:90,b:1,c:'#7a1f2b'}],3.2,0.6,g,gx+0.62,3.4,gz,Math.PI/2,{bg:'#fff4e8',h:200});
+  // gatehouse (guard room) as on satellite
+  box(8,3.5,6,'#e9dcc1',X(885)-2,0,Z(600)+2); box(8.6,0.4,6.6,'#c9a64a',X(885)-2,3.5,Z(600)+2);
+  box(1.4,1.2,1,'#5a6a3a',X(885)+3,0,Z(600)+6); // generator
+  // Baraat on the road
+  vintageCar(g, roadX(-16)+1.8, -16, Math.PI/2+0.1);
+  djTruck(g, roadX(14)+1.5, 14, -Math.PI/2+0.05);
+}
+// ---- GATE 2 (north, towards Lawn 1): grand entrance — Ganesh arch, welcome easel, floral tunnel ----
+{
+  const g = zoneGroups.gate; const gx = roadX(GATE2Z) - 6.4, gz = GATE2Z;
+  decoratedGate(g, gx, gz);
+  welcomeEasel(g, gx-4, gz+7.5, Math.PI/2-0.4, [{t:'Welcome to our',s:56,c:'#8a6a5a'},{t:'Wedding',s:60,c:'#8a6a5a'},{t:'Anjali',s:150,f:'Great Vibes',c:'#7a1f2b'},{t:'&',s:90,f:'Great Vibes',c:'#7a1f2b'},{t:'Avinash',s:150,f:'Great Vibes',c:'#7a1f2b'},{t:'Jan 2027',s:50,c:'#8a6a5a'}]);
+  floralTunnel(g, gx-3, 14.5, gz, 9, 4.6, 19.5);
+  flat(8, 9, PAVE, 12.5, gz, 0.045);
+  flat(2.2, 3.4, '#c62828', 19.5, gz-2.6, 0.075, g);          // carpet branch: turn right into Lawn 1
+  ganeshaShrine(g, 11.2, gz, Math.PI/2);
+  board([{t:'Welcome',s:150,f:'Great Vibes',c:'#c2557a'},{t:'to the wedding of',s:50,c:'#7a4a5a'},{t:'Anjali & Avinash',s:110,f:'Great Vibes',c:'#c2557a'}],1.4,1.9,g,gx-1.8,1.2,gz-3.4,Math.PI/2,{bg:'#fff8f6',h:1390});
+  // pavilion near lawn 1 (satellite)
+  box(X(835)-X(760),3.6,Z(210)-Z(120),'#e9dcc1',(X(835)+X(760))/2,0,(Z(210)+Z(120))/2);
+  box(X(835)-X(760)+0.8,0.4,Z(210)-Z(120)+0.8,'#c9a64a',(X(835)+X(760))/2,3.6,(Z(210)+Z(120))/2);
+}
+// ---- LAWN 1: Jaymala, ramp, booths, carts ----
+{
+  const g = zoneGroups.biglawn; const cz = (L1.z0+L1.z1)/2;
+  jaymalaStage(g, L1.x0+5, cz, Math.PI/2);
+  ramp(g, L1.x0+10.5, -14, cz);
+  for (let x=-50; x<=-18; x+=7) { roundTable(g, x, 0, cz-5.4); roundTable(g, x+3.5, 0, cz+5.4); }
+  squareFloralGate(g, 19.5, L1.z1+0.2, 0);
+  welcomeEasel(g, 23.5, L1.z1+2.2, 0.5, [{t:'Jaymala',s:120,f:'Great Vibes',c:'#7a1f2b'},{t:'& Reception',s:70,c:'#8a6a5a'},{t:'Anjali ❤ Avinash',s:110,f:'Great Vibes',c:'#7a1f2b'}], PINK);
+  // food carts & coffee stall along the north edge (facing south)
+  [['#cfe8a8','Chaat'],['#f8c8d8','Pani Puri'],['#fbeeb0','Mocktails'],['#cfe8a8','Paneer Tikka'],['#f8c8d8','Dosa']].forEach(([c,t],i)=>snackCart(g, -9+i*4.2, L1.z0+1.8, 0, c, t));
+  coffeeStall(g, 14.5, L1.z0+1.8, 0);
+  { const BC=['#f8c8d8','#cfe8a8','#fbeeb0','#a8d8f0']; for (let i=0;i<34;i++){ const t=i/33, bx=-9.5+26*t, by=3.4-Math.sin(Math.PI*((t*4)%1))*0.35;
+      const f=new THREE.Mesh(new THREE.ConeGeometry(0.14,0.3,3), mat(BC[i%4])); f.rotation.x=Math.PI; f.position.set(bx,by,L1.z0+1.4); g.add(f); } }
+  // booths along the south edge (facing north)
+  photoBooth1(g, -7, L1.z1-1.6, Math.PI);
+  photoBooth2(g, 1, L1.z1-1.6, Math.PI);
+  charityBooth(g, 9.5, L1.z1-1.6, Math.PI);
+  // fairy-light strings across the lawn
+  for (let x=L1.x0+12; x<L1.x1-4; x+=6) { cyl(0.08,0.08,6.5,'#777',x,0,L1.z0+0.3,g,6); cyl(0.08,0.08,6.5,'#777',x,0,L1.z1-0.3,g,6); lightString(g,[x,6.5,L1.z0+0.3],[x,6.5,L1.z1-0.3],1.4,40); }
+  spot(g, 0xffd9a0, -10, 8, cz, 30);
+}
+// ---- LAWN 2: Mandap (mandap on the EAST side facing west; aisle & guests on the west) ----
+{
+  const g = zoneGroups.mandap; const cz = (L2.z0+L2.z1)/2; const MX = x => (L2.x0+L2.x1) - x;
+  mandap(g, MX(L2.x0+6), cz, -Math.PI/2);
+  flat(L2.x1-L2.x0-12, 1.8, '#fbf3ea', MX((L2.x0+12+L2.x1)/2), cz, 0.08, g);
+  for (let i=0;i<260;i++) F(g, MX(L2.x0+11+rnd()*(L2.x1-L2.x0-12)), 0.1, cz+(rnd()-0.5)*1.6, pick([0xff6b8a,0xffffff,0xb0123a]), 0.05);
+  for (let x=L2.x0+12; x<L2.x1-1; x+=2.2) { lantern(g, MX(x), cz-1.2, 0, 1.2); lantern(g, MX(x), cz+1.2, 0, 1.2); cluster(g,MX(x+0.5),0.35,cz-1.2,0.3,14,[0xffffff,0xffc9d6]); cluster(g,MX(x+0.5),0.35,cz+1.2,0.3,14,[0xffffff,0xffc9d6]); }
+  for (let r=0;r<6;r++) for (let c=0;c<5;c++) { box(0.5,0.85,0.5,'#f4e6c8',MX(L2.x0+13+r*2.2),0,cz-2.2-c*0.9,g); box(0.5,0.85,0.5,'#f4e6c8',MX(L2.x0+13+r*2.2),0,cz+2.2+c*0.9,g); }
+  const d = grp(g, MX(L2.x1-3), 0, L2.z0+2.5, -0.3);
+  box(1.4,1.2,1.4,'#b02a3c',0,0.6,0,d); const dr=new THREE.Mesh(new THREE.ConeGeometry(1.15,1,4),mat('#d4a24c',{metalness:0.5})); dr.rotation.y=Math.PI/4; dr.position.set(0,2.3,0); add(dr,d);
+  box(5,0.12,0.12,'#8a5a2b',0,1.3,-0.5,d); box(5,0.12,0.12,'#8a5a2b',0,1.3,0.5,d);
+  cluster(d,0,2.0,0,0.8,90,[0xffffff,0xff6b8a,0xffd23f]); for (let k=0;k<8;k++) hangingStrand(d,-0.6+k*0.17,1.8,0.72,1.0,[0xffffff,0xff6b8a],0.12,0.07);
+  for (let i=0;i<5;i++) lightString(g,[L2.x0+1,7,L2.z0+2+i*5],[L2.x1-1,7,L2.z0+2+i*5],1.5,50);
+}
+// ---- LAWN 3: Haldi ----
+{
+  const g = zoneGroups.haldi; const cx=(L3.x0+L3.x1)/2;
+  haldiSet(g, L3.x0+6, (L3.z0+L3.z1)/2, Math.PI/2);
+  board([{t:'Haldi',s:160,f:'Great Vibes',c:'#b35a00'},{t:'Anjali & Avinash',s:70,c:'#7a4a00'}],1.5,1.0,g,L3.x1-3,1.4,L3.z0+3,-0.6,{bg:'#fff3b0',border:'#ff8c1a',h:680});
+  box(0.06,1.0,0.06,'#8a6a3a',L3.x1-3,0,L3.z0+3,g);
+  // parking cars
+  for (let i=0;i<7;i++) box(2,1.3,4.3,['#c0392b','#ecf0f1','#2c3e50','#7f8c8d','#2980b9','#f1c40f','#ecf0f1'][i],X(620)+3+i*3.6,0,Z(880));
+  board([{t:'P  Parking',s:120,b:1,c:'#fff'}],2.4,0.7,scene,X(880),1.6,Z(840),-0.4,{bg:'#2c3e50',border:null,h:280});
+}
+// ---- HOTEL: porch welcome stand, lobby, restaurant (ground floor) ----
+{
+  const g = zoneGroups.lobby; const gi = hotel.gfInt;
+  bridesStand(g, 9, C.z0-4.5, Math.PI);
+  BK = 'gf';
+  // lobby interior (east part of ground floor)
+  box(5,1.1,1,'#7a5a3a',4,0.3,C.z1-3,gi); box(5.2,0.08,1.2,'#e8dcc4',4,1.4,C.z1-3,gi);
+  lobbyBackdrop(gi, 4, 0.3, C.z1-1.2, Math.PI);
+  urli(gi, 3, C.z0+5, 0.3);
+  [[-2,C.z0+3],[9,C.z0+3]].forEach(([sx,sz])=>{ box(2.2,0.45,0.9,'#8a6a5a',sx,0.3,sz,gi); box(2.2,0.6,0.25,'#8a6a5a',sx,0.75,sz-0.35,gi); });
+  board([{t:'Reception',s:110,b:1,c:'#7a1f2b'}],2.2,0.5,gi,4,3.4,C.z1-0.32,Math.PI,{bg:'#fbf3e6',border:null,h:230});
+  spot(gi, 0xffe0c0, 4, 4, C.z0+7, 14);
+  // restaurant (west part)
+  const r = zoneGroups.restaurant;
+  buffet(gi, -22, 0.3, C.z1-1.4, Math.PI, 8);
+  buffet(gi, C.x0+1, 0.3, (C.z0+C.z1)/2, Math.PI/2, 6);
+  for (let i=0;i<4;i++) for (let j=0;j<2;j++) roundTable(gi, -22+i*4, 0.3, C.z0+3.6+j*4.4, '#d4a24c');
+  board([{t:'Anjali ❤ Avinash',s:120,f:'Great Vibes',c:'#7a1f2b'},{t:'Wedding Dinner',s:64,c:'#8a6a5a'},{t:'Bon appétit!',s:56,c:'#8a6a5a'}],1.6,2.0,gi,-9,1.5,C.z0+3,-Math.PI/2+0.3,{bg:'#fff8f2',h:1280});
+  box(0.06,1.4,0.06,'#c9a24a',-9,0.3,C.z0+3,gi); cluster(gi,-9,0.6,C.z0+3.2,0.35,40,[0xffc9d6,0xffffff,0xff9fb8]);
+  hotel.gfFront.push(board([{t:'Restaurant · Wedding Dinner',s:64,b:1,c:'#7a1f2b'}],7,0.9,g,-17,GF_H-1.4,C.z0-0.05,Math.PI,{bg:'#fff4e8'}));
+  spot(gi, 0xffe0c0, -17, 4, C.z0+7, 18);
+  BK = 'main';
+}
+// ---- BANQUET HALL (1st floor): Sangeet + Mehendi ----
+{
+  BK = 'ff';
+  const fi = hotel.ffInt; const y = GF_H+0.35; const cz=(C.z0+C.z1)/2;
+  sangeetStage(fi, C.x0+3.2, y, cz, Math.PI/2);
+  // 1) sangeet stage (front, west end)  2) small raised dance stage  3) guest seating  4) mehendi set to the RIGHT of the seating (north side)
+  box(7,0.25,6,'#3b2350',-17.5,y,cz,fi);
+  box(6.6,0.04,5.6,'#e8d6ff',-17.5,y+0.25,cz,fi,{roughness:0.15,emissive:'#5b2a6e',emissiveIntensity:0.12});
+  for (let i=0;i<8;i++) for (let j=0;j<6;j++) B(fi,-20.6+i*0.88,y+0.32,cz-2.5+j*1,[0xff4fd8,0x4fc3ff,0xffe14f][(i+j)%3]);
+  for (let k=0;k<30;k++) { const t=k/29; B(fi,-21+7*t,y+0.3,cz-3.05,0xfff0b0); B(fi,-21+7*t,y+0.3,cz+3.05,0xfff0b0); }
+  board([{t:'Dance Floor',s:90,b:1,c:'#ffde8a'}],2,0.4,fi,-14.1,y+0.5,cz+3.2,Math.PI/2,{bg:'#3b2350',border:null,h:205});
+  // seating area (chairs facing the stage) on the south part of the hall
+  for (let r=0;r<6;r++) for (let c=0;c<6;c++) box(0.5,0.85,0.5,'#d4a24c',-11+r*1.6,y,cz-0.3+c*1.25,fi);
+  // mehendi set to the right of the seating, facing east
+  mehendiSet(fi, -6, y, C.z0+3.2, Math.PI/2);
+  flat(7,5.4,'#f3e0c0',-5,C.z0+3.2,y+0.02,fi);
+  // lounge tables at the back of the hall
+  for (let i=0;i<2;i++) for (let j=0;j<2;j++) roundTable(fi, 4+i*4.2, y, C.z0+4+j*5.5, '#d4a24c');
+  for (let x=C.x0+1; x<C.x1-1; x+=1.2) B(fi,x,y+FF_H-0.5,C.z1-0.4,0xfff0b0);
+  BK = 'main';
+}
+
+// ======================= instancing: palms, broadleaf trees, bulbs, flowers =======================
+{
+  // palm trunks
+  const tg = new THREE.CylinderGeometry(0.16,0.26,1,7); tg.translate(0,0.5,0);
+  const trunks = new THREE.InstancedMesh(tg, mat('#8a6a48'), palms.length);
+  // frond geometry
+  const fg = new THREE.PlaneGeometry(0.9,1,1,6); fg.translate(0,0.5,0);
+  const fp = fg.attributes.position; for (let i=0;i<fp.count;i++){ const x=fp.getX(i), t=fp.getY(i); fp.setXYZ(i, x*(1-t*0.75), 0.7*t - 1.9*t*t - Math.abs(x)*0.3, t*3.4); }
+  fg.computeVertexNormals();
+  const NF=9; const fronds = new THREE.InstancedMesh(fg, mat('#3f8a35',{side:THREE.DoubleSide}), palms.length*NF);
+  const m=new THREE.Matrix4(), q=new THREE.Quaternion(), e=new THREE.Euler(), s=new THREE.Vector3(), p=new THREE.Vector3();
+  palms.forEach((pl,i)=>{
+    e.set(pl.lean,0,pl.lean*0.5); q.setFromEuler(e); m.compose(p.set(pl.x,0,pl.z), q, s.set(1,pl.h,1)); trunks.setMatrixAt(i,m);
+    const top = new THREE.Vector3(0,pl.h,0).applyQuaternion(q).add(new THREE.Vector3(pl.x,0,pl.z));
+    for (let k=0;k<NF;k++){ e.set(0, k*2*Math.PI/NF + i, 0); q.setFromEuler(e); const sc=0.85+rnd()*0.3; m.compose(top, q, s.set(sc,sc,sc)); fronds.setMatrixAt(i*NF+k, m); }
+    if (pl.lit) for (let j=0;j<46;j++){ const t=j/46, a=j*0.75; const r=0.27-0.1*t; bulbs.push([pl.x+r*Math.cos(a)+pl.lean*0.5*t*pl.h, 0.3+t*(pl.h-0.6), pl.z+r*Math.sin(a), 0xffd27a]); }
+  });
+  trunks.castShadow = fronds.castShadow = true; scene.add(trunks, fronds);
+  // broadleaf trees
+  const bt = new THREE.CylinderGeometry(0.22,0.32,1,6); bt.translate(0,0.5,0);
+  const btr = new THREE.InstancedMesh(bt, mat('#6b4a2b'), broad.length);
+  const bf = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(1,1), mat('#356b2c',{flatShading:true}), broad.length);
+  broad.forEach((b,i)=>{ m.compose(p.set(b.x,0,b.z), q.identity(), s.set(b.s,3*b.s,b.s)); btr.setMatrixAt(i,m); m.compose(p.set(b.x,4.2*b.s,b.z), q.identity(), s.set(2.6*b.s,2.2*b.s,2.6*b.s)); bf.setMatrixAt(i,m); });
+  btr.castShadow = bf.castShadow = true; scene.add(btr, bf);
+  // lanterns along driveway & north path
+  for (let x=X(520); x<X(900); x+=4) { box(0.3,0.45,0.3,'#c9a24a',x,0,Z(490)+0.6,scene,{metalness:0.5}); bulbs.push([x,0.25,Z(490)+0.6,0xffc070]); }
+  for (let z=Z(262); z<Z(480); z+=4) { box(0.3,0.45,0.3,'#c9a24a',X(768),0,z,scene,{metalness:0.5}); bulbs.push([X(768),0.25,z,0xffc070]); }
+  // halogen poles
+  [[X(520),Z(500)],[X(700),Z(500)],[X(880),Z(500)],[X(790),Z(300)],[X(790),Z(420)],[X(300),Z(230)],[X(600),Z(230)]].forEach(([x,z])=>{ cyl(0.08,0.1,6,'#555',x,0,z,scene,6); bulbs.push([x,6.2,z,0xfff6d0]); });
+}
+const bulbMat = new THREE.MeshBasicMaterial({ color:0xffffff, toneMapped:false });
+const flMat = new THREE.MeshStandardMaterial({ roughness:0.75 });
+const bulbGeo = new THREE.SphereGeometry(0.075,6,4), flGeo = new THREE.IcosahedronGeometry(1,1);
+const m4 = new THREE.Matrix4(), col = new THREE.Color();
+const BUCKET_PARENT = { main:scene, gf:hotel.gfInt, ff:hotel.ffGroup, cfront:hotel.top };
+let nB=0, nF=0;
+for (const [k,{b,f}] of Object.entries(buckets)) {
+  const parent = BUCKET_PARENT[k];
+  if (b.length) { const bm = new THREE.InstancedMesh(bulbGeo, bulbMat, b.length);
+    b.forEach(([x,y,z,c],i)=>{ m4.makeTranslation(x,y,z); bm.setMatrixAt(i,m4); bm.setColorAt(i,col.set(c)); }); bm.frustumCulled=false; parent.add(bm); nB+=b.length; }
+  if (f.length) { const fm = new THREE.InstancedMesh(flGeo, flMat, f.length);
+    f.forEach(([x,y,z,c,r],i)=>{ m4.makeScale(r,r*0.8,r).setPosition(x,y,z); fm.setMatrixAt(i,m4); fm.setColorAt(i,col.set(c)); }); fm.castShadow=false; fm.frustumCulled=false; parent.add(fm); nF+=f.length; }
+}
+console.log('bulbs', nB, 'flowers', nF);
+// bulbs/flowers inside the hotel need hiding with floors → we keep it simple: they are always drawn (walls/roof occlude them).
+
+// ---------- floating labels ----------
+const labelSprites = [];
+function makeLabel(text, sub, color, x, y, z, zone) {
+  const c = document.createElement('canvas'); c.width = 640; c.height = 170; const ctx = c.getContext('2d');
+  ctx.fillStyle = 'rgba(255,250,242,0.95)'; ctx.strokeStyle = color; ctx.lineWidth = 10;
+  ctx.beginPath(); ctx.roundRect(8,8,624,150,40); ctx.fill(); ctx.stroke();
+  ctx.fillStyle = '#5a1620'; ctx.font = '600 50px Poppins, sans-serif'; ctx.textAlign='center'; ctx.textBaseline='middle'; ctx.fillText(text, 320, 62);
+  ctx.font='400 34px Poppins, sans-serif'; ctx.fillStyle='#8a6a3a'; ctx.fillText(sub, 320, 118);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace;
+  const s = new THREE.Sprite(new THREE.SpriteMaterial({ map:t, depthTest:false, transparent:true }));
+  s.scale.set(20, 20*170/640, 1); s.position.set(x,y,z); s.renderOrder = 10; s.userData.zone = zone; scene.add(s); labelSprites.push(s);
+}
+makeLabel('Gate 1','Hotel · Baraat','#e0663a', roadX(GATE1Z)-6, 10, GATE1Z, 'gate');
+makeLabel('Lawn 1 (Big)','Jaymala · Ramp · Booths','#2f7fd0', -20, 12, (L1.z0+L1.z1)/2, 'biglawn');
+makeLabel('Lawn 2 (Middle)','Mandap · Pheras','#d6336c', (L2.x0+L2.x1)/2, 12, (L2.z0+L2.z1)/2, 'mandap');
+makeLabel('Lawn 3 (Side)','Haldi','#f2c230', (L3.x0+L3.x1)/2, 11, (L3.z0+L3.z1)/2, 'haldi');
+makeLabel('Hotel · Ground floor','Lobby · Restaurant','#c08a3e', 2, 9, C.z0-7, 'lobby');
+makeLabel('Hotel · 1st floor','Banquet: Sangeet · Mehendi','#8e44ad', -18, 22, (C.z0+C.z1)/2, 'sangeet');
+makeLabel('Gate 2','Grand entrance · Tunnel','#e0663a', roadX(GATE2Z)-6, 13, GATE2Z, 'gate');
+
+// ======================= UI =======================
+const zlist = document.getElementById('zlist');
+ZONES.forEach(z=>{ const b = document.createElement('button'); b.type='button'; b.className='zbtn'; b.dataset.id = z.id;
+  b.innerHTML = `<span class="dot" style="background:${z.color}"></span><span>${z.name}<small>${z.event}</small></span>`; b.onclick = () => selectZone(z.id, true); zlist.appendChild(b); });
+const info = document.getElementById('info'), infoBody = document.getElementById('infoBody');
+document.getElementById('infoClose').onclick = () => { info.style.display='none'; setActive(null); };
+const dlg = document.getElementById('dlg');
+document.getElementById('dlgClose').onclick = () => dlg.close(); dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+function setActive(id){ document.querySelectorAll('.zbtn').forEach(b=>b.classList.toggle('on', b.dataset.id===id)); }
+
+let floorMode = 'ext';
+function setFloor(mode) {
+  floorMode = mode;
+  ['fExt','fGround','fFirst'].forEach((id,i)=>document.getElementById(id).classList.toggle('on', ['ext','ground','first'][i]===mode));
+  hotel.top.visible = mode==='ext';
+  hotel.ffGroup.visible = mode!=='ground';
+  hotel.ffFront.forEach(w=>w.visible = mode==='ext');
+  hotel.gfFront.forEach(w=>w.visible = mode!=='ground');
+}
+document.getElementById('fExt').onclick = () => setFloor('ext');
+document.getElementById('fGround').onclick = () => { setFloor('ground'); selectZone('lobby', true); };
+document.getElementById('fFirst').onclick = () => { setFloor('first'); selectZone('sangeet', true); };
+
+function selectZone(id, fly) {
+  const z = ZONES.find(zz=>zz.id===id); if (!z) return;
+  setActive(id); setFloor(z.floor);
+  infoBody.innerHTML = `<div class="ev">${z.event}</div><h2>${z.name}</h2>${z.note?`<div class="note">${z.note}</div>`:''}
+    <ul>${z.items.map(i=>`<li>${i}</li>`).join('')}</ul>
+    <div class="ev" style="margin:8px 0 6px">Reference photos (3D model is based on these)</div>
+    <div class="thumbs">${z.photos.map(p=>`<button type="button" data-p="${p}"><img src="${IMG[p]}" alt="${PHOTO_CAPTIONS[p]}"><span>${PHOTO_CAPTIONS[p]}</span></button>`).join('')}</div>`;
+  infoBody.querySelectorAll('.thumbs button').forEach(b=> b.onclick = () => { document.getElementById('dlgImg').src = IMG[b.dataset.p]; document.getElementById('dlgCap').textContent = PHOTO_CAPTIONS[b.dataset.p]; dlg.showModal(); });
+  info.style.display = 'block';
+  if (fly) flyTo(z.cam, z.tgt);
+}
+let flight = null;
+function flyTo(pos, tgt, dur=1600) { flight = { p0:camera.position.clone(), t0:controls.target.clone(), p1:new THREE.Vector3(...pos), t1:new THREE.Vector3(...tgt), start:performance.now(), dur }; }
+const OVERVIEW = { cam:[75,95,80], tgt:[0,0,-8] };
+document.getElementById('btnOverview').onclick = () => { stopTour(); setFloor('ext'); flyTo(OVERVIEW.cam, OVERVIEW.tgt); info.style.display='none'; setActive(null); };
+const TOUR = ['gate','lobby','haldi','mehendi','sangeet','biglawn','mandap','restaurant'];
+let tourTimer = null;
+function stopTour(){ clearTimeout(tourTimer); tourTimer=null; const b=document.getElementById('btnTour'); b.classList.remove('on'); b.textContent='▶ Guided tour'; }
+document.getElementById('btnTour').onclick = (e) => { if (tourTimer) return stopTour(); e.target.classList.add('on'); e.target.textContent='■ Stop tour';
+  let i=0; const step=()=>{ selectZone(TOUR[i], true); i++; tourTimer = setTimeout(i<TOUR.length?step:stopTour, 6500); }; step(); };
+let night = false;
+function setNight(on) {
+  night = on; document.getElementById('btnNight').classList.toggle('on', on);
+  scene.background = new THREE.Color(on ? 0x0b1026 : 0xbfdcf2); scene.fog = new THREE.Fog(on ? 0x0b1026 : 0xbfdcf2, 200, 480);
+  hemi.intensity = on ? 0.2 : 1.2; hemi.color.set(on ? 0x6070b0 : 0xdfefff);
+  sun.intensity = on ? 0.25 : 2.6; sun.color.set(on ? 0x8090ff : 0xfff1d8);
+  bulbMat.color.setScalar(on ? 2.2 : 0.9); bloom.strength = on ? 0.7 : 0;
+  neonSigns.forEach(n=>n.material.color.setScalar(on ? 1.6 : 1));
+  nightLights.forEach(l => l.intensity = on ? 30 : 0);
+}
+document.getElementById('btnNight').onclick = () => setNight(!night);
+let labelsOn = true;
+document.getElementById('btnLabels').onclick = (e) => { labelsOn=!labelsOn; labelSprites.forEach(s=>s.visible=labelsOn); e.target.classList.toggle('on', labelsOn); };
+document.getElementById('btnSpin').onclick = (e) => { controls.autoRotate=!controls.autoRotate; controls.autoRotateSpeed=0.6; e.target.classList.toggle('on', controls.autoRotate); };
+
+// picking: zones by bounding regions (robust even for instanced decor)
+const REGIONS = [
+  ['gate', 22, 80, GATE2Z-4, GATE2Z+6],
+  ['biglawn', L1.x0-2, L1.x1+16, L1.z0-3, L1.z1+3],
+  ['mandap', L2.x0-2, L2.x1+2, L2.z0-2, L2.z1+2],
+  ['haldi', L3.x0-2, L3.x1+2, L3.z0-1, L3.z1+2],
+  ['gate', X(780), 80, Z(470), Z(700)],
+];
+const ray = new THREE.Raycaster(), ptr = new THREE.Vector2(); const ground = new THREE.Plane(new THREE.Vector3(0,1,0), 0);
+function zoneAt(e) {
+  ptr.set(e.clientX/innerWidth*2-1, -(e.clientY/innerHeight)*2+1); ray.setFromCamera(ptr, camera);
+  const hs = ray.intersectObjects(labelSprites.filter(s=>s.visible && s.material.opacity>0.3), false); if (hs.length) return hs[0].object.userData.zone;
+  const hit = ray.ray.intersectPlane(ground, new THREE.Vector3()); if (!hit) return null;
+  if (hit.x>C.x0 && hit.x<C.x1 && hit.z>C.z0-7 && hit.z<C.z1) {
+    if (floorMode==='first') return (hit.x>-11 && hit.x<1 && hit.z<C.z0+6.5) ? 'mehendi' : 'sangeet';
+    return hit.x>-6.5 ? 'lobby' : 'restaurant';
+  }
+  for (const [id,x0,x1,z0,z1] of REGIONS) if (hit.x>x0 && hit.x<x1 && hit.z>z0 && hit.z<z1) return id;
+  return null;
+}
+let downAt = null;
+renderer.domElement.addEventListener('pointerdown', e => { downAt=[e.clientX,e.clientY]; });
+renderer.domElement.addEventListener('pointerup', e => { if (!downAt || Math.hypot(e.clientX-downAt[0], e.clientY-downAt[1])>5) return; const z=zoneAt(e); if (z) { stopTour(); selectZone(z, true); } });
+renderer.domElement.addEventListener('pointermove', e => { renderer.domElement.style.cursor = zoneAt(e) ? 'pointer' : 'grab'; });
+controls.addEventListener('start', () => { flight = null; });
+
+// ---------- collapsible side panel ----------
+const sideEl = document.getElementById('side'), sideBtn = document.getElementById('sideToggle');
+sideBtn.onclick = () => { const open = sideEl.classList.toggle('collapsed') === false; sideBtn.classList.toggle('open', open); sideBtn.textContent = open ? '◀' : '▶ Venue areas'; };
+// ---------- on-screen navigation pad (hold to repeat) ----------
+const _off = new THREE.Vector3(), _sph = new THREE.Spherical();
+function navStep(a) {
+  flight = null;
+  const dist = camera.position.distanceTo(controls.target);
+  const fwd = new THREE.Vector3().subVectors(controls.target, camera.position).setY(0).normalize();
+  const right = new THREE.Vector3().crossVectors(fwd, new THREE.Vector3(0,1,0)).normalize();
+  const step = Math.max(0.6, dist*0.035);
+  const move = v => { camera.position.add(v); controls.target.add(v); };
+  _off.subVectors(camera.position, controls.target); _sph.setFromVector3(_off);
+  switch (a) {
+    case 'zin': _sph.radius = Math.max(controls.minDistance, _sph.radius*0.93); break;
+    case 'zout': _sph.radius = Math.min(controls.maxDistance, _sph.radius*1.08); break;
+    case 'left': move(right.multiplyScalar(-step)); return;
+    case 'right': move(right.multiplyScalar(step)); return;
+    case 'up': move(fwd.multiplyScalar(step)); return;
+    case 'down': move(fwd.multiplyScalar(-step)); return;
+    case 'rotL': _sph.theta -= 0.035; break;
+    case 'rotR': _sph.theta += 0.035; break;
+    case 'tiltU': _sph.phi = Math.max(0.05, _sph.phi-0.03); break;
+    case 'tiltD': _sph.phi = Math.min(controls.maxPolarAngle, _sph.phi+0.03); break;
+  }
+  _off.setFromSpherical(_sph); camera.position.copy(controls.target).add(_off);
+}
+let navTimer = null;
+document.querySelectorAll('#nav button').forEach(b => {
+  const a = b.dataset.a;
+  const stop = () => { clearInterval(navTimer); navTimer = null; };
+  b.addEventListener('pointerdown', e => { e.preventDefault(); stopTour();
+    if (a === 'home') { setFloor('ext'); flyTo(OVERVIEW.cam, OVERVIEW.tgt); info.style.display='none'; setActive(null); return; }
+    navStep(a); stop(); navTimer = setInterval(() => navStep(a), 40); });
+  ['pointerup','pointerleave','pointercancel'].forEach(ev => b.addEventListener(ev, stop));
+});
+addEventListener('keydown', e => { const k = { ArrowUp:'up', ArrowDown:'down', ArrowLeft:'left', ArrowRight:'right', '+':'zin', '=':'zin', '-':'zout', q:'rotL', e:'rotR' }[e.key]; if (k) { navStep(k); e.preventDefault(); } });
+
+addEventListener('resize', () => { camera.aspect=innerWidth/innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth,innerHeight); composer.setSize(innerWidth,innerHeight); });
+
+setNight(false); setFloor('ext');
+try { const h = location.hash; if (h.includes('night')) setNight(true); const mm = h.match(/zone=(\w+)/); if (mm) setTimeout(()=>selectZone(mm[1], true), 200);
+  const cm = h.match(/cam=([-\d.,]+)/); if (cm) { const v=cm[1].split(',').map(Number); setTimeout(()=>{ info.style.display='none'; flyTo(v.slice(0,3), v.slice(3,6), 10); }, 400); }
+  const fm = h.match(/floor=(\w+)/); if (fm) setTimeout(()=>setFloor(fm[1]), 300); } catch {}
+
+const clock = new THREE.Clock();
+const fires = []; scene.traverse(o=>{ if (o.userData && o.userData.fire) fires.push(o.userData.fire); });
+function tick() {
+  const t = clock.getElapsedTime();
+  if (flight) { let k=Math.min(1,(performance.now()-flight.start)/flight.dur); k = k<.5 ? 4*k*k*k : 1-Math.pow(-2*k+2,3)/2;
+    camera.position.lerpVectors(flight.p0, flight.p1, k); controls.target.lerpVectors(flight.t0, flight.t1, k); if (k>=1) flight=null; }
+  fires.forEach(f=>{ f.scale.y = 1+0.25*Math.sin(t*12); f.scale.x = f.scale.z = 1+0.1*Math.sin(t*9); });
+  controls.update();
+  labelSprites.forEach(s => { s.material.opacity = THREE.MathUtils.clamp((camera.position.distanceTo(s.position)-60)/30, 0, 1); });
+  composer.render(); requestAnimationFrame(tick);
+}
+tick();
+document.getElementById('loading').remove();
+if (!/zone=|cam=/.test(location.hash)) flyTo(OVERVIEW.cam, OVERVIEW.tgt, 2500);
+window.__ready = true;
+</script>
+</body>
+</html>
